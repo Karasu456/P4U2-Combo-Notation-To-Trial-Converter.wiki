@@ -80,8 +80,9 @@ This page details all of the allowed button inputs available for each character.
 | ------------- | ------------- |
 | 5AA | Auto Combo 2nd |
 | 5AAA | P4U2 Auto Combo 3rd |
-| 5AAA | Shadow Auto Combo 3rd |
 | 5AAAA | Stylish Aerial Raging Lion (A) | 
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | Shadow Auto Combo 3rd |
 | 5AAAA | Shadow Stylish Ziocar - Swift Strike (D) | 
 | 5AAAAA | Stylish Ziodyne (C) |
 | 5AAAAA | Shadow Stylish Ziodyne (C) |
@@ -125,6 +126,9 @@ This page details all of the allowed button inputs available for each character.
 | ------------- | ------------- |
 | 5AA | P4U2 Auto Combo 2nd |
 | 5AAA | P4U2 Auto Combo 3rd |
+| 5AAAA | Stylish VSlash - Flying Flash Cut (C) | 
+| 5AAAAA | Stylish Flying Kunai (A) |
+| 5AAAAAA | Stylish Garudyne (C) |
 | 5AA | Shadow Auto Combo 2nd |
 | 5AAA | Shadow Auto Combo 3rd |
 | 5AAAA | Shadow Stylish VSlash - Flying Flash Cut (C) | 
@@ -304,12 +308,12 @@ This page details all of the allowed button inputs available for each character.
 | 6BB | Forward BB |
 | 4B | Backward B |
 | 4BB | Backward BB |
-| j.6B | Aerial Forward B |
-| j.4B | Aerial Backward B |
-| 3D | Crouching Forward D |
-| 1D | Crouching Backward D |
-| j.6D | Aerial Forward D |
-| j.4D | Aerial Backward D |
+| j.6B | Aerial 6B |
+| j.4B | Aerial 4B |
+| 3D | Crouching 3D |
+| 1D | Crouching 1D |
+| j.6D | Aerial 6D |
+| j.4D | Aerial 4D |
 | 236A | Agi (A) |
 | 236B | Agi (B) |
 | 236AB | Agi (AB) |
@@ -344,10 +348,53 @@ This page details all of the allowed button inputs available for each character.
 | Base Buttons | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | P4U2 Auto Combo 2nd |
-| 5AA | Shadow Auto Combo 2nd |
 | 5AAA | P4U2 Auto Combo 3rd |
+| 5AAAA | Stylish Aerial Cruel Attack (A) |
+| 5AAAAA | Stylish Ass Whoopin', Tatsumi-Style (A) |
+| 5AA | Shadow Auto Combo 2nd |
 | 5AAA | Shadow Auto Combo 3rd |
-
+| 5AAAA | Stylish Cruel Attack (A) |
+| 5AAAAA | Stylish Ass Whoopin', Tatsumi-Style (A) |
+| 5[B] | Charged Neutral B |
+| 5DD | Neutral D |
+| 5DDD | Neutral D |
+| 5DDDD | Neutral D |
+| j.DD | Aerial D |
+| j.DDD | Aerial D |
+| j.DDDD | Aerial D |
+| 236A | Cruel Attack (A) |
+| 236B | Cruel Attack (B) |
+| 236AB | Cruel Attack (AB) |
+| j.236A | Aerial Cruel Attack (A) |
+| j.236B | Aerial Cruel Attack (B) |
+| j.236AB | Aerial Cruel Attack (AB) |
+| 236B~j.214A | Cruel Attack (B) ~ Bet Ya Can't Take This! (A)|
+| 236B~j.214B | Cruel Attack (B) ~ Bet Ya Can't Take This! (B)|
+| 236B~j.214AB | Cruel Attack (B) ~ Bet Ya Can't Take This! (AB)|
+| 236AB~j.214A | Cruel Attack (AB) ~ Bet Ya Can't Take This! (A)|
+| 236AB~j.214B | Cruel Attack (AB) ~ Bet Ya Can't Take This! (B)|
+| 236AB~j.214AB | Cruel Attack (AB) ~ Bet Ya Can't Take This! (AB)|
+| CD~236A | Throw ~ Added Cruel Attack (A) |
+| CD~236B | Throw ~ Added Cruel Attack (B) |
+| CD~236AB | Throw ~ Added Cruel Attack (AB) |
+| Throw~236A | Throw ~ Added Cruel Attack (A) |
+| Throw~236B | Throw ~ Added Cruel Attack (B) |
+| Throw~236AB | Throw ~ Added Cruel Attack (AB) |
+| 2AB~236A | Sweep ~ Added Cruel Attack (A) |
+| 2AB~236B | Sweep ~ Added Cruel Attack (B) |
+| 2AB~236AB | Sweep ~ Added Cruel Attack (AB) |
+| Sweep~236A | Sweep ~ Added Cruel Attack (A) |
+| Sweep~236B | Sweep ~ Added Cruel Attack (B) |
+| Sweep~236AB | Sweep ~ Added Cruel Attack (AB) |
+| 214C | This'll Hurt! (C) |
+| 214D | This'll Hurt! (D) |
+| 214CD | This'll Hurt! (CD) |
+| 214C~236A | This'll Hurt! (C) ~ Added Cruel Attack (A) |
+| 214C~236B | This'll Hurt! (C) ~ Added Cruel Attack (B) |
+| 214C~236AB | This'll Hurt! (C) ~ Added Cruel Attack (AB) |
+| 214D~236A | This'll Hurt! (D) ~ Added Cruel Attack (A) |
+| 214D~236B | This'll Hurt! (D) ~ Added Cruel Attack (B) |
+| 214D~236AB | This'll Hurt! (D) ~ Added Cruel Attack (AB) |
 
 ## Teddie
 
