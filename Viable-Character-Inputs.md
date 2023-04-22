@@ -1,7 +1,7 @@
 This page details all of the allowed button inputs available for each character. Common Actions are universally bound button inputs that are used for each character, while Shadow Actions are only for characters that have a Shadow form. And finally, each of these listed inputs are case-specific and will require that you follow them fully.
 
 ## Common Actions
-| Base Buttons | Corresponding Action |
+| Common Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5A | Neutral A | 
 | 5B | Neutral B | 
@@ -13,7 +13,7 @@ This page details all of the allowed button inputs available for each character.
 | 2C | Crouch C |
 | 2D | Crouch D |
 
-| Air Buttons | Corresponding Action |
+| Common Aerial Inputs | Corresponding Action |
 | ------------- | ------------- |
 | j.A | Aerial A | 
 | j.2A | Aerial 2A | 
@@ -26,7 +26,7 @@ This page details all of the allowed button inputs available for each character.
 | j.D | Aerial D |
 | j.2D | Aerial 2D |
 
-| Common Cancels | Corresponding Action |
+| Common Cancel Inputs | Corresponding Action |
 | ------------- | ------------- |
 | jc | Jump Cancel | 
 | Jump Cancel | Jump Cancel | 
@@ -39,7 +39,7 @@ This page details all of the allowed button inputs available for each character.
 | IAD | Instant Air Dash |
 | IAD(Back) | Instant Air Backdash |
 
-| Common Macros | Corresponding Action |
+| Common Macro Inputs | Corresponding Action |
 | ------------- | ------------- |
 | CD | Throw | 
 | Throw | Throw | 
@@ -67,7 +67,7 @@ This page details all of the allowed button inputs available for each character.
 | IK | Instant Kill or Astral |
 
 ## Shadow Actions
-| Shadow Buttons | Corresponding Action |
+| Shadow Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | Shadow Auto Combo 2nd | 
 | 5AAA | Shadow Auto Combo 3rd | 
@@ -76,7 +76,7 @@ This page details all of the allowed button inputs available for each character.
 
 ## Yu Narukami
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | Auto Combo 2nd |
 | 5AAA | P4U2 Auto Combo 3rd |
@@ -122,7 +122,7 @@ This page details all of the allowed button inputs available for each character.
 
 ## Yosuke Hanamura
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | P4U2 Auto Combo 2nd |
 | 5AAA | P4U2 Auto Combo 3rd |
@@ -227,7 +227,7 @@ This page details all of the allowed button inputs available for each character.
 
 ## Chie Satonaka
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | P4U2 Auto Combo 2nd |
 | 5AAA | P4U2 Auto Combo 3rd |
@@ -293,7 +293,7 @@ This page details all of the allowed button inputs available for each character.
 
 ## Yukiko Amagi
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | P4U2 Auto Combo 2nd |
 | 5AA | Shadow Auto Combo 2nd |
@@ -345,7 +345,7 @@ This page details all of the allowed button inputs available for each character.
 
 ## Kanji Tatsumi
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | P4U2 Auto Combo 2nd |
 | 5AAA | P4U2 Auto Combo 3rd |
@@ -395,84 +395,109 @@ This page details all of the allowed button inputs available for each character.
 | 214D~236A | This'll Hurt! (D) ~ Added Cruel Attack (A) |
 | 214D~236B | This'll Hurt! (D) ~ Added Cruel Attack (B) |
 | 214D~236AB | This'll Hurt! (D) ~ Added Cruel Attack (AB) |
+| 214CD~236A | This'll Hurt! (CD) ~ Added Cruel Attack (A) |
+| 214CD~236B | This'll Hurt! (CD) ~ Added Cruel Attack (B) |
+| 214CD~236AB | This'll Hurt! (CD) ~ Added Cruel Attack (AB) |
+| 236C | Gotcha! (C) |
+| 236D | Gotcha! (D) |
+| 236CD | Gotcha! (CD) |
+| 236C~236A | Gotcha! (C) ~ Added Cruel Attack (A) |
+| 236C~236B | Gotcha! (C) ~ Added Cruel Attack (B) |
+| 236C~236AB | Gotcha! (C) ~ Added Cruel Attack (AB) |
+| [4]6C | Primal Force (C) |
+| [4]6D | Primal Force (D) |
+| [4]6CD | Primal Force (CD) |
+| j.214A | Bet Ya Can't Take This! (A) |
+| j.214B | Bet Ya Can't Take This! (B) |
+| j.214AB | Bet Ya Can't Take This! (AB) |
+| 236236A | Ass Whoopin', Tatsumi-Style (A) |
+| 236236B | Ass Whoopin', Tatsumi-Style (B) |
+| 236236AB | Ass Whoopin', Tatsumi-Style (AB) |
+| 214214C | Burn To A Crisp!! (C) |
+| 214214D | Burn To A Crisp!! (D) |
+| 214214CD | Burn To A Crisp!! (CD) |
 
 ## Teddie
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Naoto Shirogane
 
+| Character Specific Inputs | Corresponding Action |
+| ------------- | ------------- |
 
 ## Mitsuru Kirijo
 
+| Character Specific Inputs | Corresponding Action |
+| ------------- | ------------- |
 
 ## Akihiko Sanada
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Aigis
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Elizabeth
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Labrys
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Shadow Labrys
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Yukari Takeba
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Junpei Iori
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Minazuki
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Sho
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Rise Kujikawa
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Ken Amada
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Tohru Adachi
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Marie
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Margaret
 
-| Base Buttons | Corresponding Action |
+| Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
