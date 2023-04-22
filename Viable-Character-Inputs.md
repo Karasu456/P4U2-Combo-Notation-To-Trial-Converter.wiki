@@ -296,12 +296,12 @@ This page details all of the allowed button inputs available for each character.
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | P4U2 Auto Combo 2nd |
-| 5AA | Shadow Auto Combo 2nd |
 | 5AAA | P4U2 Auto Combo 3rd |
-| 5AAA | Shadow Auto Combo 3rd |
 | 5AAAA | Stylish Flame Dance (B) |
-| 5AAAA | Shadow Stylish Agi (A) |
 | 5AAAAA | Stylish Agidyne (C) |
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | Shadow Auto Combo 3rd |
+| 5AAAA | Shadow Stylish Agi (A) |
 | 5AAAAA | Shadow Stylish Agidyne (C) |
 | 5BB | Neutral BB |
 | 6B | Forward B |
@@ -353,8 +353,8 @@ This page details all of the allowed button inputs available for each character.
 | 5AAAAA | Stylish Ass Whoopin', Tatsumi-Style (A) |
 | 5AA | Shadow Auto Combo 2nd |
 | 5AAA | Shadow Auto Combo 3rd |
-| 5AAAA | Stylish Cruel Attack (A) |
-| 5AAAAA | Stylish Ass Whoopin', Tatsumi-Style (A) |
+| 5AAAA | Shadow Stylish Cruel Attack (A) |
+| 5AAAAA | Shadow Stylish Ass Whoopin', Tatsumi-Style (A) |
 | 5[B] | Held Neutral B |
 | 5DD | Neutral D |
 | 5DDD | Neutral D |
@@ -421,6 +421,19 @@ This page details all of the allowed button inputs available for each character.
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | P4U2 Auto Combo 2nd |
+| 5AAA | P4U2 Auto Combo 3rd |
+| 5AAAA | Stylish Bearscrew (A) |
+| 5AAAAA | Stylish Tomahawk (C) |
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | Shadow Auto Combo 3rd |
+| 5AAAA | Shadow Stylish Bearscrew (B) |
+| 5AAAAA | Shadow Stylish Tomahawk (C) |
+| 5D(Pinwheel) | Neutral D - Pinwheel |
+| 5D(Heavy-Armor Agni) | Neutral D - Heavy-Armor Agni |
+| 5D(Oil Drum) | Neutral D - Oil Drum |
+| 5D(Dry Ice) | Neutral D - Dry Ice |
+| 5D(Mobile Model Varna) | Neutral D - Mobile Model Varna |
 | j.AB | Aerial All Out Attack |
 | 236A | Bearscrew (A) |
 | 236B | Bearscrew (B) |
@@ -436,31 +449,423 @@ This page details all of the allowed button inputs available for each character.
 | 236D(Warp) | Teddie Warp (D) |
 | 236CD(Warp) | Teddie Warp (CD) |
 | 236C~236C | Teddivision (C) ~ Teddie Warp (C) |
+| 236C~236D | Teddivision (C) ~ Teddie Warp (D) |
+| 236C~236CD | Teddivision (C) ~ Teddie Warp (CD) |
+| 236D~236C | Teddivision (D) ~ Teddie Warp (C) |
+| 236D~236D | Teddivision (D) ~ Teddie Warp (D) |
+| 236D~236CD | Teddivision (D) ~ Teddie Warp (CD) |
+| 236CD~236C | Teddivision (CD) ~ Teddie Warp (C) |
+| 236CD~236D | Teddivision (CD) ~ Teddie Warp (D) |
+| 236CD~236CD | Teddivision (CD) ~ Teddie Warp (CD) |
+| 22A | 2D Teddie (A) |
+| 236236C | Tomahawk (C) |
+| 236236D | Tomahawk (D) |
+| 236236CD | Tomahawk (CD) |
+| 236236C(Hold) | Held Tomahawk (C) |
+| 236236D(Hold) | Held Tomahawk (D) |
+| 236236CD(Hold) | Held Tomahawk (CD) |
+| j.236236C | Aerial Tomahawk (C) |
+| j.236236D | Aerial Tomahawk (D) |
+| j.236236CD | Aerial Tomahawk (CD) |
+| j.236236C(Hold) | Held Aerial Tomahawk (C) |
+| j.236236D(Hold) | Held Aerial Tomahawk (D) |
+| j.236236CD(Hold) | Held Aerial Tomahawk (CD) |
+| Tomahawk C(Explosion) | Tomahawk Explosion (C) |
+| Tomahawk D(Explosion) | Tomahawk Explosion (D) |
+| 236236A | Mystery Teddie SP (A) |
+| 236236B | Mystery Teddie SP (B) |
+| 236236AB | Mystery Teddie SP (AB) |
+| j.236236A | Aerial Mystery Teddie SP (A) |
+| j.236236B | Aerial Mystery Teddie SP (B) |
+| j.236236AB | Aerial Mystery Teddie SP (AB) |
+| 214214C | Circus Bear (C) |
+| 214214D | Circus Bear (D) |
+| 214214CD | Circus Bear (CD) |
+| 214214A | Nihil Hand (A) |
+| 214214B | Nihil Hand (B) |
+| 214214AB | Nihil Hand (AB) |
+| 214214A~A | Nihil Hand (A) ~ Nihil Hand Follow Up (A) |
+| 214214B~A | Nihil Hand (B) ~ Nihil Hand Follow Up (A) |
+| 214214AB~A | Nihil Hand (AB) ~ Nihil Hand Follow Up (A) |
+| 214214A~B | Nihil Hand (A) ~ Nihil Hand Follow Up (B) |
+| 214214B~B | Nihil Hand (B) ~ Nihil Hand Follow Up (B) |
+| 214214AB~B | Nihil Hand (AB) ~ Nihil Hand Follow Up (B) |
+| 214214A~C | Nihil Hand (A) ~ Nihil Hand Follow Up (C) |
+| 214214B~C | Nihil Hand (B) ~ Nihil Hand Follow Up (C) |
+| 214214AB~C | Nihil Hand (AB) ~ Nihil Hand Follow Up (C) |
+| 214214A~D | Nihil Hand (A) ~ Nihil Hand Follow Up (D) |
+| 214214B~D | Nihil Hand (B) ~ Nihil Hand Follow Up (D) |
+| 214214AB~D | Nihil Hand (AB) ~ Nihil Hand Follow Up (D) |
 
 ## Naoto Shirogane
-
+For Naoto's SB Snipe actions, there's a hit count command used in the trial data labeled '**h#**'. This enables the move to be marked as completed when the hit count is equal to the value of #. As a result, they will need to be adjusted per combo.
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | P4U2 Auto Combo 2nd |
+| 5AAA | P4U2 Auto Combo 3rd |
+| 5AAAA | Stylish Double Fangs (A) |
+| 5AAAAA | Stylish Snipe(Special) |
+| 5AAAAAA | Stylish Anti-S SP Pistol (A) |
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | Shadow Auto Combo 3rd |
+| 5AAAA | Shadow Stylish Aim (B) |
+| 5AAAAA | Shadow Stylish Snipe(Front) |
+| 5AAAAAA | Shadow Stylish Anti-S SP Pistol (A) |
+| 2[C] | Held Crouching C |
+| BD~A | Shield of Justice ~ Counter Shot |
+| BD~B | Shield of Justice ~ Counter Shot |
+| BD~C | Shield of Justice ~ Counter Shot |
+| BD~D | Shield of Justice ~ Counter Shot |
+| DP~A | Shield of Justice ~ Counter Shot |
+| DP~B | Shield of Justice ~ Counter Shot |
+| DP~C | Shield of Justice ~ Counter Shot |
+| DP~D | Shield of Justice ~ Counter Shot |
+| BD~4A | Shield of Justice ~ Safety |
+| BD~4B | Shield of Justice ~ Safety |
+| BD~4C | Shield of Justice ~ Safety |
+| BD~4D | Shield of Justice ~ Safety |
+| DP~4A | Shield of Justice ~ Safety |
+| DP~4B | Shield of Justice ~ Safety |
+| DP~4C | Shield of Justice ~ Safety |
+| DP~4D | Shield of Justice ~ Safety |
+| CD~C | Throw Follow Up |
+| CD~D | Throw Follow Up |
+| Throw~D | Throw Follow Up |
+| Throw~D | Throw Follow Up |
+| 236A | Double Fangs (A) |
+| 236B | Double Fangs (B) |
+| 236AB | Double Fangs (AB) |
+| j.236A | Aerial Double Fangs (A) |
+| j.236B | Aerial Double Fangs (B) |
+| j.236AB | Aerial Double Fangs (AB) |
+| 236A~D | Double Fangs (A) ~ Cancel Aim |
+| 236B~D | Double Fangs (B) ~ Cancel Aim |
+| 236AB~D | Double Fangs (AB) ~ Cancel Aim |
+| 236A~214A | Double Fangs (A) ~ Cancel Aim |
+| 236B~214A | Double Fangs (B) ~ Cancel Aim |
+| 236AB~214A | Double Fangs (AB) ~ Cancel Aim |
+| 236A~6D | Double Fangs (A) ~ Snipe(Special) |
+| 236B~6D | Double Fangs (B) ~ Snipe(Special) |
+| 236AB~6D | Double Fangs (AB) ~ Snipe(Special) |
+| 236A~(Ax5) | Double Fangs (A) ~ Snipe(Front) |
+| 236B~(Ax5) | Double Fangs (B) ~ Snipe(Front) |
+| 236AB~(Ax5) | Double Fangs (AB) ~ Snipe(Front) |
+| 236A~(Ax5)~6D | Double Fangs (A) ~ Snipe(Front) ~ Snipe(Special) |
+| 236B~(Ax5)~6D | Double Fangs (B) ~ Snipe(Front) ~ Snipe(Special) |
+| 236AB~(Ax5)~6D | Double Fangs (AB) ~ Snipe(Front) ~ Snipe(Special) |
+| 236A~(Bx5) | Double Fangs (A) ~ Snipe(Ricochet) |
+| 236B~(Bx5) | Double Fangs (B) ~ Snipe(Ricochet) |
+| 236AB~(Bx5) | Double Fangs (AB) ~ Snipe(Ricochet) |
+| 236A~(Bx5)~6D | Double Fangs (A) ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 236B~(Bx5)~6D | Double Fangs (B) ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 236AB~(Bx5)~6D | Double Fangs (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 236A~(Cx5) | Double Fangs (A) ~ Snipe(Anti-Air) |
+| 236B~(Cx5) | Double Fangs (B) ~ Snipe(Anti-Air) |
+| 236AB~(Cx5) | Double Fangs (AB) ~ Snipe(Anti-Air) |
+| 236A~(Cx5)~6D | Double Fangs (A) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 236B~(Cx5)~6D | Double Fangs (B) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 236AB~(Cx5)~6D | Double Fangs (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 236A~(AB)~(Ax4) | Double Fangs (A) ~ Snipe (AB) ~ Snipe(Front) |
+| 236B~(AB)~(Ax4) | Double Fangs (B) ~ Snipe (AB) ~ Snipe(Front) |
+| 236AB~(AB)~(Ax4) | Double Fangs (AB) ~ Snipe (AB) ~ Snipe(Front) |
+| 236A~(AB)~(Ax4)~6D | Double Fangs (A) ~ Snipe (AB) ~ Snipe(Front) ~ Snipe(Special) |
+| 236B~(AB)~(Ax4)~6D | Double Fangs (B) ~ Snipe (AB) ~ Snipe(Front) ~ Snipe(Special) |
+| 236AB~(AB)~(Ax4)~6D | Double Fangs (AB) ~ Snipe (AB) ~ Snipe(Front) ~ Snipe(Special) |
+| 236A~(AB)~(Bx4) | Double Fangs (A) ~ Snipe (AB) ~ Snipe(Ricochet) |
+| 236B~(AB)~(Bx4) | Double Fangs (B) ~ Snipe (AB) ~ Snipe(Ricochet) |
+| 236AB~(AB)~(Bx4) | Double Fangs (AB) ~ Snipe (AB) ~ Snipe(Ricochet) |
+| 236A~(AB)~(Bx4)~6D | Double Fangs (A) ~ Snipe (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 236B~(AB)~(Bx4)~6D | Double Fangs (B) ~ Snipe (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 236AB~(AB)~(Bx4)~6D | Double Fangs (AB) ~ Snipe (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 236A~(AB)~(Cx4) | Double Fangs (A) ~ Snipe (AB) ~ Snipe(Anti-Air) |
+| 236B~(AB)~(Cx4) | Double Fangs (B) ~ Snipe (AB) ~ Snipe(Anti-Air) |
+| 236AB~(AB)~(Cx4) | Double Fangs (AB) ~ Snipe (AB) ~ Snipe(Anti-Air) |
+| 236A~(AB)~(Cx4)~6D | Double Fangs (A) ~ Snipe (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 236B~(AB)~(Cx4)~6D | Double Fangs (B) ~ Snipe (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 236AB~(AB)~(Cx4)~6D | Double Fangs (AB) ~ Snipe (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 214A | Aim (A) |
+| 214B | Aim (B) |
+| 214AB | Aim (AB) |
+| 214A~D | Aim (A) ~ Cancel Aim |
+| 214B~D | Aim (B) ~ Cancel Aim |
+| 214AB~D | Aim (AB) ~ Cancel Aim |
+| 214A~214A | Aim (A) ~ Cancel Aim |
+| 214B~214A | Aim (B) ~ Cancel Aim |
+| 214AB~214A | Aim (AB) ~ Cancel Aim |
+| 214A~6D | Aim (A) ~ Snipe(Special) |
+| 214B~6D | Aim (B) ~ Snipe(Special) |
+| 214AB~6D | Aim (AB) ~ Snipe(Special) |
+| 214A~(Ax5) | Aim (A) ~ Snipe(Front) |
+| 214B~(Ax5) | Aim (B) ~ Snipe(Front) |
+| 214AB~(Ax5) | Aim (AB) ~ Snipe(Front) |
+| 214A~(Ax5)~6D | Aim (A) ~ Snipe(Front) ~ Snipe(Special) |
+| 214B~(Ax5)~6D | Aim (B) ~ Snipe(Front) ~ Snipe(Special) |
+| 214AB~(Ax5)~6D | Aim (AB) ~ Snipe(Front) ~ Snipe(Special) |
+| 214A~(Bx5) | Aim (A) ~ Snipe(Ricochet) |
+| 214B~(Bx5) | Aim (B) ~ Snipe(Ricochet) |
+| 214AB~(Bx5) | Aim (AB) ~ Snipe(Ricochet) |
+| 214A~(Bx5)~6D | Aim (A) ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 214B~(Bx5)~6D | Aim (B) ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 214AB~(Bx5)~6D | Aim (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 214A~(Cx5) | Aim (A) ~ Snipe(Anti-Air) |
+| 214B~(Cx5) | Aim (B) ~ Snipe(Anti-Air) |
+| 214AB~(Cx5) | Aim (AB) ~ Snipe(Anti-Air) |
+| 214A~(Cx5)~6D | Aim (A) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 214B~(Cx5)~6D | Aim (B) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 214AB~(Cx5)~6D | Aim (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 214A~(AB)~(Ax4) | Aim (A) ~ Snipe (AB) ~ Snipe(Front) |
+| 214B~(AB)~(Ax4) | Aim (B) ~ Snipe (AB) ~ Snipe(Front) |
+| 214AB~(AB)~(Ax4) | Aim (AB) ~ Snipe (AB) ~ Snipe(Front) |
+| 214A~(AB)~(Ax4)~6D | Aim (A) ~ Snipe (AB) ~ Snipe(Front) ~ Snipe(Special) |
+| 214B~(AB)~(Ax4)~6D | Aim (B) ~ Snipe (AB) ~ Snipe(Front) ~ Snipe(Special) |
+| 214AB~(AB)~(Ax4)~6D | Aim (AB) ~ Snipe (AB) ~ Snipe(Front) ~ Snipe(Special) |
+| 214A~(AB)~(Bx4) | Aim (A) ~ Snipe (AB) ~ Snipe(Ricochet) |
+| 214B~(AB)~(Bx4) | Aim (B) ~ Snipe (AB) ~ Snipe(Ricochet) |
+| 214AB~(AB)~(Bx4) | Aim (AB) ~ Snipe (AB) ~ Snipe(Ricochet) |
+| 214A~(AB)~(Bx4)~6D | Aim (A) ~ Snipe (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 214B~(AB)~(Bx4)~6D | Aim (B) ~ Snipe (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 214AB~(AB)~(Bx4)~6D | Aim (AB) ~ Snipe (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 214A~(AB)~(Cx4) | Aim (A) ~ Snipe (AB) ~ Snipe(Anti-Air) |
+| 214B~(AB)~(Cx4) | Aim (B) ~ Snipe (AB) ~ Snipe(Anti-Air) |
+| 214AB~(AB)~(Cx4) | Aim (AB) ~ Snipe (AB) ~ Snipe(Anti-Air) |
+| 214A~(AB)~(Cx4)~6D | Aim (A) ~ Snipe (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 214B~(AB)~(Cx4)~6D | Aim (B) ~ Snipe (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 214AB~(AB)~(Cx4)~6D | Aim (AB) ~ Snipe (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 214C | Hair-Trigger Megido (C) |
+| 214D | Hair-Trigger Megido (D) |
+| 214CD | Hair-Trigger Megido (CD) |
+| j.214CD | Aerial Hair-Trigger Megido (CD) |
+| 236C | Blight (C) |
+| 236D | Blight (D) |
+| 236CD | Blight (CD) |
+| 236236A | Anti-S SP Pistol (A) |
+| 236236B | Anti-S SP Pistol (B) |
+| 236236AB | Anti-S SP Pistol (AB) |
+| j.236236A | Aerial Anti-S SP Pistol (A) |
+| j.236236B | Aerial Anti-S SP Pistol (B) |
+| j.236236AB | Aerial Anti-S SP Pistol (AB) |
+| 236236C | Hamaon |
+| 236236D | Mudoon |
+| 236236CD | Hamaon (CD) |
+| 214214A~(Ax3)~C | Raid (A) ~ Raid Shot (A) x3 ~ Critical Shot (C) |
+| 214214B~(Ax3)~C | Raid (B) ~ Raid Shot (A) x3 ~ Critical Shot (C) |
+| 214214A~(Ax3)~D | Raid (A) ~ Raid Shot (A) x3 ~ Critical Shot (D) |
+| 214214B~(Ax3)~D | Raid (B) ~ Raid Shot (A) x3 ~ Critical Shot (D) |
+| 214214A~C | Raid (A) ~ Critical Shot (C) |
+| 214214A~D | Raid (A) ~ Critical Shot (D) |
 
 ## Mitsuru Kirijo
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | P4U2 Auto Combo 2nd |
+| 5AAA | P4U2 Auto Combo 3rd |
+| 5AAAA | Stylish Coup Droit (A) |
+| 5AAAAA | Stylish Myriad Arrows (A) |
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | Shadow Auto Combo 3rd |
+| 5AAAA | Shadow Auto Combo 4th |
+| 5AAAAA | Shadow Auto Combo 5th |
+| 5AAAAAA | Shadow Stylish Coup Droit (A) |
+| 5AAAAAAA | Shadow Stylish Myriad Arrows (A) |
+| 5[B] | Held Neutral B |
+| 6[B] | Held Neutral 6B |
+| 4[B] | Held Neutral 4B |
+| 2[B] | Held Crouching B |
+| 3[B] | Held Crouching 3B |
+| 1[B] | Held Crouching 1B |
+| 5[C] | Held Neutral C |
+| 2AA | Crouching A 2nd |
+| 2AAA | Crouching A 3rd |
+| 5DD | Neutral DD |
+| 2DD | Crouching DD |
+| j.DD | Aerial DD |
+| j.BD | Aerial Getsu-ei |
+| j.DP | Aerial Getsu-ei |
+| [4]6A | Coup Droit (A) |
+| [4]6B | Coup Droit (B) |
+| [4]6[B] | Held Coup Droit (B) |
+| [4]6AB | Coup Droit (AB) |
+| [1]6A | Coup Droit (A) |
+| [1]6B | Coup Droit (B) |
+| [1]6[B] | Held Coup Droit (B) |
+| [1]6AB | Coup Droit (AB) |
+| [2]8C | Bufula (C) |
+| [2]8D | Bufula (D) |
+| [2]8CD | Bufula (CD) |
+| [1]8C | Bufula (C) |
+| [1]8D | Bufula (D) |
+| [1]8CD | Bufula (CD) |
+| [4]6C | Tentarafoo (C) |
+| [4]6D | Tentarafoo (D) |
+| [4]6CD | Tentarafoo (CD) |
+| [1]6C | Tentarafoo (C) |
+| [1]6D | Tentarafoo (D) |
+| [1]6CD | Tentarafoo (CD) |
+| 236236A | Myriad Arrows (A) |
+| 236236B | Myriad Arrows (B) |
+| 236236AB | Myriad Arrows (AB) |
+| 236236A(Full Charge) | Full Charge Myriad Arrows (A) |
+| 236236B(Full Charge) | Full Charge Myriad Arrows (B) |
+| 236236AB(Full Charge) | Full Charge Myriad Arrows (AB) |
 
 ## Akihiko Sanada
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | P4U2 Auto Combo 2nd |
+| 5AAA | P4U2 Auto Combo 3rd |
+| 5AAAA | P4U2 Auto Combo 4th |
+| 5AAAAA | P4U2 Auto Combo 5th |
+| 5AAAAAA | P4U2 Auto Combo 6th |
+| 5AAAAAAA | Stylish Assault Dive (A) |
+| 5AAAAAAAA | Stylish Cyclone Uppercut (A) |
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | Shadow Auto Combo 3rd |
+| 5AAAA | Shadow Stylish Boomerang Hook (A) |
+| 5AAAAA | Shadow Stylish Corkscrew (A) |
+| 5AAAAAA | Shadow Stylish Maziodyne (C) |
+| 236A | Kill Rush (A) |
+| 236B | Kill Rush (B) |
+| 236AB | Kill Rush (AB) |
+| 214A | Dodge Strike (A) |
+| 214B | Dodge Strike (B) |
+| 214AB | Dodge Strike (AB) |
+| 6A | Corkscrew (A) |
+| 6B | Corkscrew (B) |
+| 6AB | Corkscrew (AB) |
+| 4A | Boomerang Hook (A) |
+| 4B | Boomerang Hook (B) |
+| 4AB | Boomerang Hook (AB) |
+| 8A | Sonic Punch (A) |
+| 8B | Sonic Punch (B) |
+| 8AB | Sonic Punch (AB) |
+| 236C | Duck (C) |
+| 236D | Duck (D) |
+| 236CD | Duck (CD) |
+| 6C | Duck (C) |
+| 6D | Duck (D) |
+| 6CD | Duck (CD) |
+|214C | Weave (C) |
+|214D | Weave (D) |
+|214CD | Weave (CD) |
+|4C | Weave (C) |
+|4D | Weave (D) |
+|4CD | Weave (CD) |
+| j.214A | Assault Dive (A) |
+| j.214B | Assault Dive (B) |
+| j.214AB | Assault Dive (AB) |
+| 236236A | Cyclone Uppercut (A) |
+| 236236B | Cyclone Uppercut (B) |
+| 236236AB | Cyclone Uppercut (AB) |
+| 236236C | Thunder Fists (C) |
+| 236236D | Thunder Fists (D) |
+| 236236CD | Thunder Fists (CD) |
+| 214214C | Maziodyne (C) |
+| 214214CD | Maziodyne (CD) |
 
 ## Aigis
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | P4U2 Auto Combo 2nd |
+| 5AAA | P4U2 Auto Combo 3rd |
+| 5AAAA | P4U2 Auto Combo 4th |
+| 5AAAAA | Stylish Aerial 7th Gen Radical Cannon (B) |
+| 5AAAAAA | Stylish Goddess Shield (D) |
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | Shadow Auto Combo 3rd |
+| 5AAAA | Shadow Stylish Aerial 7th Gen Radical Cannon (B) |
+| 5AAAAA | Shadow Stylish Goddess Shield (D) |
+| j.1B | Aerial 1B |
+| j.3B | Aerial 3B |
+| j.BD | Aerial Escape Change |
+| j.DP | Aerial Escape Change |
+| 22A | Mode Change (A) |
+| 22B | Mode Change (B) |
+| 22AB | Mode Change (AB) |
+| 236A | 7th Gen Gatling Blast (A) |
+| 236B | 7th Gen Gatling Blast (B) |
+| 236AB | 7th Gen Gatling Blast (AB) |
+| 214A | 7th Gen Radical Cannon (A) |
+| 214B | 7th Gen Radical Cannon (B) |
+| 214AB | 7th Gen Radical Cannon (AB) |
+| j.214A | Aerial 7th Gen Radical Cannon (A) |
+| j.214B | Aerial 7th Gen Radical Cannon (B) |
+| j.214AB | Aerial 7th Gen Radical Cannon (AB) |
+| j.236A | 7th Gen Vulcan Cannon (A) |
+| j.236B | 7th Gen Vulcan Cannon (B) |
+| j.236AB | 7th Gen Vulcan Cannon (AB) |
+| 66(Orgia) | Orgia Boost |
+| j.66(Orgia) | Orgia Boost |
+| 44(Orgia) | Orgia Back Boost |
+| j.44(Orgia) | Orgia Back Boost |
+| j.AB(Orgia) | Orgia Air Boost |
+| j.2AC(Orgia) | Orgia Hover Boost |
+| 236C | Megido Fire EX (C) |
+| 236D | Megido Fire EX (D) |
+| 236CD | Megido Fire EX (CD) |
+| j.236C | Aerial Megido Fire EX (C) |
+| j.236D | Aerial Megido Fire EX (D) |
+| j.236CD | Aerial Megido Fire EX (CD) |
+| 214C | Pandora Missile Launcher (C) |
+| 214CD | Pandora Missile Launcher (CD) |
+| j.214C | Aerial Pandora Missile Launcher (C) |
+| j.214CD | Aerial Pandora Missile Launcher (CD) |
+| 236236C | Goddess Shield (C) |
+| 236236D | Goddess Shield (D) |
+| 236236CD | Goddess Shield (CD) |
+| j.236236C | Aerial Goddess Shield (C) |
+| j.236236D | Aerial Goddess Shield (D) |
+| j.236236CD | Aerial Goddess Shield (CD) |
+| j.236236AB | Multi-Mounted Machine Gun Orion |
+| 214214C | Heavenly Spear (C) |
+| 214214D | Heavenly Spear (D) |
+| 214214CD | Heavenly Spear (CD) |
+| 214214AB | Extreme Orgia Mode |
 
 ## Elizabeth
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | P4U2 Auto Combo 2nd |
+| 5AAA | P4U2 Auto Combo 3rd |
+| 5AAAA | Stylish Mabufudyne (AB) |
+| 5AAAAA | Stylish Maragidyne (CD) |
+| 5AAAAAA | Stylish Magarudyne (CD) |
+| 5AAAAAAA | Stylish Maziodyne (AB) |
+| 5BB | Neutral BB |
+| 5BBB | Neutral BBB |
+| 5C(Miss) | Neutral C (Miss) |
+| 236A | Maziodyne (A) |
+| 236B | Maziodyne (B) |
+| 236AB | Maziodyne (AB) |
+| j.236A | Aerial Maziodyne (A) |
+| j.236B | Aerial Maziodyne (B) |
+| j.236AB | Aerial Maziodyne (AB) |
+| 236A(Awakened) | Awakened Maziodyne (A) |
+| j.236A(Awakened) | Aerial Awakened Maziodyne (A) |
+| 214A | Mabufudyne (A) |
+| 214B | Mabufudyne (B) |
+| 214AB | Mabufudyne (AB) |
+| 236C | Magarudyne (C) |
+| 236D | Magarudyne (D) |
+| 236CD | Magarudyne (CD) |
+| j.236C | Aerial Magarudyne (C) |
+| [2]8A | Debilitate (A) |
+| [2]8B | Debilitate (B) |
+| [2]8AB | Debilitate (AB) |
+| 236236A | Mind Charge (A) |
+| 236236B | Mind Charge (B) |
+| 236236AB | Mind Charge (AB) |
+| 236236C | Mahamaon |
+| 236236D | Mamudoon |
+| 236236CD | Mamudoon (CD) |
+| 214214A | Diarahan (A) |
+| 214214AB | Diarahan (AB) |
+| 214214C | Ghastly Wail (C) |
+| 214214D | Ghastly Wail (D) |
+| 214214C | Ghastly Wail (CD) |
 
 ## Labrys
 
