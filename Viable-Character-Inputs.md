@@ -124,12 +124,12 @@ This page details all of the allowed button inputs available for each character.
 | Base Buttons | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | P4U2 Auto Combo 2nd |
-| 5AA | Shadow Auto Combo 2nd |
 | 5AAA | P4U2 Auto Combo 3rd |
+| 5AA | Shadow Auto Combo 2nd |
 | 5AAA | Shadow Auto Combo 3rd |
-| 5AAAA | Stylish VSlash - Flying Flash Cut (C) | 
-| 5AAAAA | Stylish Flying Kunai (A) |
-| 5AAAAAA | Stylish Garudyne (C) |
+| 5AAAA | Shadow Stylish VSlash - Flying Flash Cut (C) | 
+| 5AAAAA | Shadow Stylish Flying Kunai (A) |
+| 5AAAAAA | Shadow Stylish Garudyne (C) |
 | j.AA | Aerial AA |
 | 236A | Dash Spring (A) |
 | 236B | Dash Spring (B) |
@@ -227,10 +227,10 @@ This page details all of the allowed button inputs available for each character.
 | ------------- | ------------- |
 | 5AA | P4U2 Auto Combo 2nd |
 | 5AAA | P4U2 Auto Combo 3rd |
-| 5AA | Shadow Auto Combo 2nd |
-| 5AAA | Shadow Auto Combo 3rd |
 | 5AAAA | Stylish Herculean Strike (A) |
 | 5AAAAA | Stylish God's Hand (D) |
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | Shadow Auto Combo 3rd |
 | 5AAAA | Shadow Stylish Rampage (A) |
 | 5AAAAA | Shadow Stylish Skull Cracker (A) |
 | 5AAAAAA | Shadow Stylish God's Hand (C) |
@@ -297,6 +297,7 @@ This page details all of the allowed button inputs available for each character.
 | 5AAA | Shadow Auto Combo 3rd |
 | 5AAAA | Stylish Flame Dance (B) |
 | 5AAAA | Shadow Stylish Agi (A) |
+| 5AAAAA | Stylish Agidyne (C) |
 | 5AAAAA | Shadow Stylish Agidyne (C) |
 | 5BB | Neutral BB |
 | 6B | Forward B |
