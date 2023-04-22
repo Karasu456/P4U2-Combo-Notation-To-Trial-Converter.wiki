@@ -12,6 +12,8 @@ This page details all of the allowed button inputs available for each character.
 | 2B | Crouch B | 
 | 2C | Crouch C |
 | 2D | Crouch D |
+| 222CD | Instant Kill or Astral |
+| IK | Instant Kill or Astral |
 
 | Common Aerial Inputs | Corresponding Action |
 | ------------- | ------------- |
@@ -63,8 +65,6 @@ This page details all of the allowed button inputs available for each character.
 | OMC | One More Cancel or Rapid Cancel |
 | One More Burst! | One More Burst |
 | OMB | One More Burst |
-| 222CD | Instant Kill or Astral |
-| IK | Instant Kill or Astral |
 
 ## Shadow Actions
 | Shadow Specific Inputs | Corresponding Action |
@@ -355,7 +355,7 @@ This page details all of the allowed button inputs available for each character.
 | 5AAA | Shadow Auto Combo 3rd |
 | 5AAAA | Stylish Cruel Attack (A) |
 | 5AAAAA | Stylish Ass Whoopin', Tatsumi-Style (A) |
-| 5[B] | Charged Neutral B |
+| 5[B] | Held Neutral B |
 | 5DD | Neutral D |
 | 5DDD | Neutral D |
 | 5DDDD | Neutral D |
@@ -421,6 +421,21 @@ This page details all of the allowed button inputs available for each character.
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| j.AB | Aerial All Out Attack |
+| 236A | Bearscrew (A) |
+| 236B | Bearscrew (B) |
+| 236AB | Bearscrew (AB) |
+| j.236A | Aerial Bearscrew (A) |
+| j.236B | Aerial Bearscrew (B) |
+| j.236AB | Aerial Bearscrew (AB) |
+| 236C | Teddivision (C) |
+| 236D | Teddivision (D) |
+| 236CD | Teddivision (CD) |
+| 236[D] | Held Teddivision (D) |
+| 236C(Warp) | Teddie Warp (C) |
+| 236D(Warp) | Teddie Warp (D) |
+| 236CD(Warp) | Teddie Warp (CD) |
+| 236C~236C | Teddivision (C) ~ Teddie Warp (C) |
 
 ## Naoto Shirogane
 
