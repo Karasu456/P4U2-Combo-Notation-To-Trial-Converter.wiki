@@ -1,4 +1,3 @@
-# Viable Character Inputs
 This page details all of the allowed button inputs available for each character. Common Actions are universally bound button inputs that are used for each character, while Shadow Actions are only for characters that have a Shadow form. And finally, each of these listed inputs are case-specific and will require that you follow them fully.
 
 ## Common Actions
@@ -76,14 +75,15 @@ This page details all of the allowed button inputs available for each character.
 | Frenzy | Shadow Frenzy | 
 
 ## Yu Narukami
+
 | Base Buttons | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | Auto Combo 2nd |
 | 5AAA | P4U2 Auto Combo 3rd |
-| 5AAAA | Stylish Aerial Raging Lion (A) | 
-| 5AAAAA | Stylish Ziodyne (C) |
 | 5AAA | Shadow Auto Combo 3rd |
+| 5AAAA | Stylish Aerial Raging Lion (A) | 
 | 5AAAA | Shadow Stylish Ziocar - Swift Strike (D) | 
+| 5AAAAA | Stylish Ziodyne (C) |
 | 5AAAAA | Shadow Stylish Ziodyne (C) |
 | j.BD | Aerial Big Gamble | 
 | j.DP | Aerial Big Gamble | 
@@ -121,18 +121,237 @@ This page details all of the allowed button inputs available for each character.
 
 ## Yosuke Hanamura
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
+| 5AA | P4U2 Auto Combo 2nd |
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | P4U2 Auto Combo 3rd |
+| 5AAA | Shadow Auto Combo 3rd |
+| 5AAAA | Stylish VSlash - Flying Flash Cut (C) | 
+| 5AAAAA | Stylish Flying Kunai (A) |
+| 5AAAAAA | Stylish Garudyne (C) |
+| j.AA | Aerial AA |
+| 236A | Dash Spring (A) |
+| 236B | Dash Spring (B) |
+| 236AB | Dash Spring (AB) |
+| j.236A | Moonsault (A) |
+| j.214A | Moonsault (A) |
+| j.6A | Moonsault (A) |
+| j.4A | Moonsault (A) |
+| j.236A~A | Moonsault (A) ~ Crescent Slash (A) |
+| j.214A~A | Moonsault (A) ~ Crescent Slash (A) |
+| j.6A~A | Moonsault (A) ~ Crescent Slash (A) |
+| j.4A~A | Moonsault (A) ~ Crescent Slash (A) |
+| j.236A~B | Moonsault (A) ~ Crescent Slash (B) |
+| j.214A~B | Moonsault (A) ~ Crescent Slash (B) |
+| j.6A~B | Moonsault (A) ~ Crescent Slash (B) |
+| j.4A~B | Moonsault (A) ~ Crescent Slash (B) |
+| j.236A~AB | Moonsault (A) ~ Crescent Slash (AB) |
+| j.214A~AB | Moonsault (A) ~ Crescent Slash (AB) |
+| j.6A~AB | Moonsault (A) ~ Crescent Slash (AB) |
+| j.4A~AB | Moonsault (A) ~ Crescent Slash (AB) |
+| j.236B | Moonsault (B) |
+| j.214B | Moonsault (B) |
+| j.6B | Moonsault (B) |
+| j.4B | Moonsault (B) |
+| j.236B~A | Moonsault (B) ~ Crescent Slash (A) |
+| j.214B~A | Moonsault (B) ~ Crescent Slash (A) |
+| j.6B~A | Moonsault (B) ~ Crescent Slash (A) |
+| j.4B~A | Moonsault (B) ~ Crescent Slash (A) |
+| j.236B~B | Moonsault (B) ~ Crescent Slash (B) |
+| j.214B~B | Moonsault (B) ~ Crescent Slash (B) |
+| j.6B~B | Moonsault (B) ~ Crescent Slash (B) |
+| j.4B~B | Moonsault (B) ~ Crescent Slash (B) |
+| j.236B~AB | Moonsault (B) ~ Crescent Slash (AB) |
+| j.214B~AB | Moonsault (B) ~ Crescent Slash (AB) |
+| j.6B~AB | Moonsault (B) ~ Crescent Slash (AB) |
+| j.4B~AB | Moonsault (B) ~ Crescent Slash (AB) |
+| j.236AB | Moonsault (AB) |
+| j.214AB | Moonsault (AB) |
+| j.6AB | Moonsault (AB) |
+| j.4AB | Moonsault (AB) |
+| j.236AB~A | Moonsault (AB) ~ Crescent Slash (A) |
+| j.214AB~A | Moonsault (AB) ~ Crescent Slash (A) |
+| j.6AB~A | Moonsault (AB) ~ Crescent Slash (A) |
+| j.4AB~A | Moonsault (AB) ~ Crescent Slash (A) |
+| j.236AB~B | Moonsault (AB) ~ Crescent Slash (B) |
+| j.214AB~B | Moonsault (AB) ~ Crescent Slash (B) |
+| j.6AB~B | Moonsault (AB) ~ Crescent Slash (B) |
+| j.4AB~B | Moonsault (AB) ~ Crescent Slash (B) |
+| j.236AB~AB | Moonsault (AB) ~ Crescent Slash (AB) |
+| j.214AB~AB | Moonsault (AB) ~ Crescent Slash (AB) |
+| j.6AB~AB | Moonsault (AB) ~ Crescent Slash (AB) |
+| j.4AB~AB | Moonsault (AB) ~ Crescent Slash (AB) |
+| j.2A | Flying Kunai (A) |
+| j.2B | Flying Kunai (B) |
+| j.2AB | Flying Kunai (AB) |
+| 236C | Tentarafoo (C) |
+| 236D | Tentarafoo (D) |
+| 236CD | Tentarafoo (CD) |
+| j.236C | VSlash - Flying Flash Cut (C) |
+| j.214C | VSlash - Flying Flash Cut (C) |
+| j.6C | VSlash - Flying Flash Cut (C) |
+| j.4C | VSlash - Flying Flash Cut (C) |
+| j.236D | VSlash - Flying Flash Cut (D) |
+| j.214D | VSlash - Flying Flash Cut (D) |
+| j.6D | VSlash - Flying Flash Cut (D) |
+| j.4D | VSlash - Flying Flash Cut (D) |
+| j.236CD | VSlash - Flying Flash Cut (CD) |
+| j.214CD | VSlash - Flying Flash Cut (CD) |
+| j.6CD | VSlash - Flying Flash Cut (CD) |
+| j.4CD | VSlash - Flying Flash Cut (CD) |
+| j.2C | Mirage Slash (C) |
+| j.2D | Mirage Slash (D) |
+| j.2CD | Mirage Slash (CD) |
+| 236236C | Garudyne (C) |
+| 236236D | Garudyne (D) |
+| 236236CD | Garudyne (CD) |
+| j.236236C | Garudyne (C) |
+| j.236236D | Garudyne (D) |
+| j.236236CD | Garudyne (CD) |
+| 214214C | Sukukaja (C) |
+| 214214D | Sukukaja (D) |
+| 214214CD | Sukukaja (CD) |
+| 5A(Sukukaja) | Sukukaja Auto Combo 1st |
+| 5AA(Sukukaja) | Sukukaja Auto Combo 2nd |
+| 5AAA(Sukukaja) | Sukukaja Auto Combo 3rd |
+| 5AAAA(Sukukaja) | Sukukaja Auto Combo 4th |
+| 5AAAAA(Sukukaja) | Sukukaja Auto Combo 5th |
+| 214214C | Shippu - Nagareboshi (C) |
+| 214214D | Shippu - Nagareboshi (D) |
+| 214214CD | Shippu - Nagareboshi (CD) |
 
 ## Chie Satonaka
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
+| 5AA | P4U2 Auto Combo 2nd |
+| 5AAA | P4U2 Auto Combo 3rd |
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | Shadow Auto Combo 3rd |
+| 5AAAA | Stylish Herculean Strike (A) |
+| 5AAAAA | Stylish God's Hand (D) |
+| 5AAAA | Shadow Stylish Rampage (A) |
+| 5AAAAA | Shadow Stylish Skull Cracker (A) |
+| 5AAAAAA | Shadow Stylish God's Hand (C) |
+| 2DD | Crouching DD |
+| j.8D | Aerial 8D |
+| j.BD | Aerial High Counter |
+| j.DP | Aerial High Counter |
+| 236A | Rampage (A) |
+| j.236A | Aerial Rampage (A) |
+| 236A~236A | Rampage (A) ~ Skull Cracker (A) |
+| j.236A~236A | Aerial Rampage (A) ~ Skull Cracker (A) |
+| 236A~236B | Rampage (A) ~ Skull Cracker (B) |
+| j.236A~236B | Aerial Rampage (A) ~ Skull Cracker (B) |
+| 236A~236AB | Rampage (A) ~ Skull Cracker (AB) |
+| j.236A~236AB | Aerial Rampage (A) ~ Skull Cracker (AB) |
+| 236B | Rampage (B) |
+| j.236B | Aerial Rampage (B) |
+| 236B~236A | Rampage (B) ~ Skull Cracker (A) |
+| j.236B~236A | Aerial Rampage (B) ~ Skull Cracker (A) |
+| 236B~236B | Rampage (B) ~ Skull Cracker (B) |
+| j.236B~236B | Aerial Rampage (B) ~ Skull Cracker (B) |
+| 236B~236AB | Rampage (B) ~ Skull Cracker (AB) |
+| j.236B~236AB | Aerial Rampage (B) ~ Skull Cracker (AB) |
+| 236AB | Rampage (AB) |
+| j.236AB | Aerial Rampage (AB) |
+| 236AB~236A | Rampage (AB) ~ Skull Cracker (A) |
+| j.236AB~236A | Aerial Rampage (AB) ~ Skull Cracker (A) |
+| 236AB~236B | Rampage (AB) ~ Skull Cracker (B) |
+| j.236AB~236B | Aerial Rampage (AB) ~ Skull Cracker (B) |
+| 236AB~236AB | Rampage (AB) ~ Skull Cracker (AB) |
+| j.236AB~236AB | Aerial Rampage (AB) ~ Skull Cracker (AB) |
+| 214A | Herculean Strike (A) |
+| 214B | Herculean Strike (B) |
+| 214AB | Herculean Strike (AB) |
+| 236C | Dragon Kick (C) |
+| 236D | Dragon Kick (D) |
+| 236CD | Dragon Kick (CD) |
+| j.236C | Aerial Dragon Kick (C) |
+| j.236D | Aerial Dragon Kick (D) |
+| j.236CD | Aerial Dragon Kick (CD) |
+| 214C | Black Spot (C) |
+| 214D | Black Spot (D) |
+| 214CD | Black Spot (CD) |
+| 236236C | God's Hand (C) |
+| 236236D | God's Hand (D) |
+| 236236CD | God's Hand (CD) |
+| 236236A | Power Charge (A) |
+| 236236B | Power Charge (B) |
+| 236236AB | Power Charge (AB) |
+| 214214C | Agneyastra (C) |
+| 214214D | Agneyastra (D) |
+| 214214CD | Agneyastra (CD) |
+| j.214214C | Aerial Agneyastra (C) |
+| j.214214D | Aerial Agneyastra (D) |
+| j.214214CD | Aerial Agneyastra (CD) |
 
 ## Yukiko Amagi
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
+| 5AA | P4U2 Auto Combo 2nd |
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | P4U2 Auto Combo 3rd |
+| 5AAA | Shadow Auto Combo 3rd |
+| 5AAAA | Stylish Flame Dance (B) |
+| 5AAAA | Shadow Stylish Agi (A) |
+| 5AAAAA | Shadow Stylish Agidyne (C) |
+| 5BB | Neutral BB |
+| 6B | Forward B |
+| 6BB | Forward BB |
+| 4B | Backward B |
+| 4BB | Backward BB |
+| j.6B | Aerial Forward B |
+| j.4B | Aerial Backward B |
+| 3D | Crouching Forward D |
+| 1D | Crouching Backward D |
+| j.6D | Aerial Forward D |
+| j.4D | Aerial Backward D |
+| 236A | Agi (A) |
+| 236B | Agi (B) |
+| 236AB | Agi (AB) |
+| j.236A | Aerial Agi (A) |
+| j.236B | Aerial Agi (B) |
+| j.236AB | Aerial Agi (AB) |
+| A(Release) | Agi Explosion (A) |
+| B(Release) | Agi Explosion (B) |
+| A(SB - Release) | Agi Explosion (AB - A) |
+| B(SB - Release) | Agi Explosion (AB - B) |
+| 236C | Maragi (C) |
+| 236D | Maragi (D) |
+| 236CD | Maragi (CD) |
+| 214A | Flame Dance (A) |
+| 214B | Flame Dance (B) |
+| 214AB | Flame Dance (AB) |
+| 214C | Fire Boost |
+| 214D | Fire Break |
+| 214CD | Fire Amp |
+| 214214A | Phoenix Flame Swirl (A) |
+| 214214B | Phoenix Flame Swirl (B) |
+| 214214AB | Phoenix Flame Swirl (AB) |
+| 236236C | Agidyne (C) |
+| 236236D | Agidyne (D) |
+| 236236CD | Agidyne (CD) |
+| 214214C | Maragidyne (C) |
+| 214214D | Maragidyne (D) |
+| 214214CD | Maragidyne (CD) |
 
 ## Kanji Tatsumi
+
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
+| 5AA | P4U2 Auto Combo 2nd |
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | P4U2 Auto Combo 3rd |
+| 5AAA | Shadow Auto Combo 3rd |
 
 
 ## Teddie
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Naoto Shirogane
 
@@ -142,41 +361,70 @@ This page details all of the allowed button inputs available for each character.
 
 ## Akihiko Sanada
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Aigis
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Elizabeth
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Labrys
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Shadow Labrys
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Yukari Takeba
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Junpei Iori
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Minazuki
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Sho
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Rise Kujikawa
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Ken Amada
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Tohru Adachi
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Marie
 
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
 
 ## Margaret
+
+| Base Buttons | Corresponding Action |
+| ------------- | ------------- |
