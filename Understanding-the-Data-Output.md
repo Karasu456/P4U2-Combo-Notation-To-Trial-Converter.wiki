@@ -1,0 +1,5 @@
+Our data output is going to be in the form of two DataGridView objects on the right side of the app. The first one, in the middle of the app, is going to be dedicated to our current combo's settings and character specific settings. While the second one, in the bottom right corner, is dedicated to the combo's associated trial data. Both of the DataGridView's right columns, will be the cells that we'll need to copy & paste into [Kiwi515's P4U2 Trial Editor](https://github.com/kiwi515/P4U2TrialEditor) to create a new custom trial.
+
+![P4U2 Combo Notation To Trial Converter Controls](https://user-images.githubusercontent.com/99434390/233851832-eb3dcffa-a333-4238-95b7-9a55996837f0.png)
+
+![Copy-Pasted Data into Kiwi515's P4U2 Trial Editor](https://user-images.githubusercontent.com/99434390/233851831-c9588649-6fbc-40d7-8b4c-c896d381e119.png)
