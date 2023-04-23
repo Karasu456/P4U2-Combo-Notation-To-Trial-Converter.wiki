@@ -1219,6 +1219,120 @@ Normal/Shadow Auto Combos are the same.
 | j.236A | Hougetsuzan: Destructive Fang (A) |
 | j.236B | Hougetsuzan: Destructive Fang (B) |
 | j.236AB | Hougetsuzan: Destructive Fang (AB) |
+| 236C | High-Speed Movement (C) |
+| 236D | High-Speed Movement (D) |
+| 236CD | High-Speed Movement (CD) |
+| j.236C | Aerial High-Speed Movement (C) |
+| j.236D | Aerial High-Speed Movement (D) |
+| j.236CD | Aerial High-Speed Movement (CD) |
+| 236A~A | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (A) |
+| 236A~B | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (B) |
+| 236A~AB | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (AB) |
+| 236B~A | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (A) |
+| 236B~B | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (B) |
+| 236B~AB | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (AB) |
+| 236AB~A | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (A) |
+| 236AB~B | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (B) |
+| 236AB~AB | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (AB) |
+| 236A~(A)~A | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (A) ~ Destructive Fang (A) |
+| 236A~(A)~B | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (A) ~ Destructive Fang (B) |
+| 236A~(A)~AB | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (A) ~ Destructive Fang (AB) |
+| 236A~(B)~A | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (B) ~ Destructive Fang (A) |
+| 236A~(B)~B | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (B) ~ Destructive Fang (B) |
+| 236A~(B)~AB | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (B) ~ Destructive Fang (AB) |
+| 236A~(AB)~A | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (AB) ~ Destructive Fang (A) |
+| 236A~(AB)~B | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (AB) ~ Destructive Fang (B) |
+| 236A~(AB)~AB | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (AB) ~ Destructive Fang (AB) |
+| 236B~(A)~A | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (A) ~ Destructive Fang (A) |
+| 236B~(A)~B | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (A) ~ Destructive Fang (B) |
+| 236B~(A)~AB | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (A) ~ Destructive Fang (AB) |
+| 236B~(B)~A | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (B) ~ Destructive Fang (A) |
+| 236B~(B)~B | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (B) ~ Destructive Fang (B) |
+| 236B~(B)~AB | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (B) ~ Destructive Fang (AB) |
+| 236B~(AB)~A | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (AB) ~ Destructive Fang (A) |
+| 236B~(AB)~B | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (AB) ~ Destructive Fang (B) |
+| 236B~(AB)~AB | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (AB) ~ Destructive Fang (AB) |
+| 236AB~(A)~A | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (A) ~ Destructive Fang (A) |
+| 236AB~(A)~B | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (A) ~ Destructive Fang (B) |
+| 236AB~(A)~AB | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (A) ~ Destructive Fang (AB) |
+| 236AB~(B)~A | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (B) ~ Destructive Fang (A) |
+| 236AB~(B)~B | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (B) ~ Destructive Fang (B) |
+| 236AB~(B)~AB | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (B) ~ Destructive Fang (AB) |
+| 236AB~(AB)~A | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (AB) ~ Destructive Fang (A) |
+| 236AB~(AB)~B | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (AB) ~ Destructive Fang (B) |
+| 236AB~(AB)~AB | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (AB) ~ Destructive Fang (AB) |
+| 236A~C | Hougetsuzan: Flash Fang (A) ~ High-Speed Movement (C) |
+| 236A~D | Hougetsuzan: Flash Fang (A) ~ High-Speed Movement (D) |
+| 236A~CD | Hougetsuzan: Flash Fang (A) ~ High-Speed Movement (CD) |
+| 236B~C | Hougetsuzan: Flash Fang (B) ~ High-Speed Movement (C) |
+| 236B~D | Hougetsuzan: Flash Fang (B) ~ High-Speed Movement (D) |
+| 236B~CD | Hougetsuzan: Flash Fang (B) ~ High-Speed Movement (CD) |
+| 236AB~C | Hougetsuzan: Flash Fang (AB) ~ High-Speed Movement (C) |
+| 236AB~D | Hougetsuzan: Flash Fang (AB) ~ High-Speed Movement (D) |
+| 236AB~CD | Hougetsuzan: Flash Fang (AB) ~ High-Speed Movement (CD) |
+| 236A~(A)~C | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (A) ~ High-Speed Movement (C) |
+| 236A~(A)~D | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (A) ~ High-Speed Movement (D) |
+| 236A~(A)~CD | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (A) ~ High-Speed Movement (CD) |
+| 236A~(B)~C | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (B) ~ High-Speed Movement (C) |
+| 236A~(B)~D | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (B) ~ High-Speed Movement (D) |
+| 236A~(B)~CD | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (B) ~ High-Speed Movement (CD) |
+| 236A~(AB)~C | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (AB) ~ High-Speed Movement (C) |
+| 236A~(AB)~D | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (AB) ~ High-Speed Movement (D) |
+| 236A~(AB)~CD | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (AB) ~ High-Speed Movement (CD) |
+| 236B~(A)~C | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (A) ~ High-Speed Movement (C) |
+| 236B~(A)~D | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (A) ~ High-Speed Movement (D) |
+| 236B~(A)~CD | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (A) ~ High-Speed Movement (CD) |
+| 236B~(B)~C | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (B) ~ High-Speed Movement (C) |
+| 236B~(B)~D | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (B) ~ High-Speed Movement (D) |
+| 236B~(B)~CD | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (B) ~ High-Speed Movement (CD) |
+| 236B~(AB)~C | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (AB) ~ High-Speed Movement (C) |
+| 236B~(AB)~D | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (AB) ~ High-Speed Movement (D) |
+| 236B~(AB)~CD | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (AB) ~ High-Speed Movement (CD) |
+| 236AB~(A)~C | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (A) ~ High-Speed Movement (C) |
+| 236AB~(A)~D | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (A) ~ High-Speed Movement (D) |
+| 236AB~(A)~CD | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (A) ~ High-Speed Movement (CD) |
+| 236AB~(B)~C | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (B) ~ High-Speed Movement (C) |
+| 236AB~(B)~D | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (B) ~ High-Speed Movement (D) |
+| 236AB~(B)~CD | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (B) ~ High-Speed Movement (CD) |
+| 236AB~(AB)~C | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (AB) ~ High-Speed Movement (C) |
+| 236AB~(AB)~D | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (AB) ~ High-Speed Movement (D) |
+| 236AB~(AB)~CD | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (AB) ~ High-Speed Movement (CD) |
+| 214A~A | Hougetsuzan: Soaring Fang (A) ~ Destructive Fang (A) |
+| 214A~B | Hougetsuzan: Soaring Fang (A) ~ Destructive Fang (B) |
+| 214A~AB | Hougetsuzan: Soaring Fang (A) ~ Destructive Fang (AB) |
+| 214B~A | Hougetsuzan: Soaring Fang (B) ~ Destructive Fang (A) |
+| 214B~B | Hougetsuzan: Soaring Fang (B) ~ Destructive Fang (B) |
+| 214B~AB | Hougetsuzan: Soaring Fang (B) ~ Destructive Fang (AB) |
+| 214AB~A | Hougetsuzan: Soaring Fang (AB) ~ Destructive Fang (A) |
+| 214AB~B | Hougetsuzan: Soaring Fang (AB) ~ Destructive Fang (B) |
+| 214AB~AB | Hougetsuzan: Soaring Fang (AB) ~ Destructive Fang (AB) |
+| 214A~C | Hougetsuzan: Soaring Fang (A) ~ High-Speed Movement (C) |
+| 214A~D | Hougetsuzan: Soaring Fang (A) ~ High-Speed Movement (D) |
+| 214A~CD | Hougetsuzan: Soaring Fang (A) ~ High-Speed Movement (CD) |
+| 214B~C | Hougetsuzan: Soaring Fang (B) ~ High-Speed Movement (C) |
+| 214B~D | Hougetsuzan: Soaring Fang (B) ~ High-Speed Movement (D) |
+| 214B~CD | Hougetsuzan: Soaring Fang (B) ~ High-Speed Movement (CD) |
+| 214AB~C | Hougetsuzan: Soaring Fang (AB) ~ High-Speed Movement (C) |
+| 214AB~D | Hougetsuzan: Soaring Fang (AB) ~ High-Speed Movement (D) |
+| 214AB~CD | Hougetsuzan: Soaring Fang (AB) ~ High-Speed Movement (CD) |
+| [4]6A | Survival Knife (A) |
+| [1]6A | Survival Knife (A) |
+| [4]6B | Survival Knife (B) |
+| [1]6B | Survival Knife (B) |
+| [4]6C | Survival Knife (C) |
+| [1]6C | Survival Knife (C) |
+| [4]6D | Survival Knife (D) |
+| [1]6D | Survival Knife (D) |
+| [4]6AB | Survival Knife (AB) |
+| [1]6AB | Survival Knife (AB) |
+| [4]6CD | Survival Knife (CD) |
+| [1]6CD | Survival Knife (CD) |
+|236236A | Blazing Moon Barrage (A) |
+|236236B | Blazing Moon Barrage (B) |
+|236236AB | Blazing Moon Barrage (AB) |
+| 214214A | Moon Smasher (A) |
+| 214214B | Moon Smasher (B) |
+| 214214AB | Moon Smasher (AB) |
 
 ## Rise Kujikawa
 Normal/Shadow Auto Combos are the same.
