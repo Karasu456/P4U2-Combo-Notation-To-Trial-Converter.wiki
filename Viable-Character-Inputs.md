@@ -1205,21 +1205,188 @@ Normal/Shadow Auto Combo's are the same.
 Normal/Shadow Auto Combo's are the same.
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | Auto Combo 2nd |
+| 5AAA | Auto Combo 3rd |
+| 5AAAA | Stylish ROCK YOU! (A) |
+| 5AAAAA | Stylish Hysterical Slap (A) |
+| 236A | ROCK YOU! (A) |
+| 236B | ROCK YOU! (B) |
+| 236AB | ROCK YOU! (AB) |
+| 214A | No Touching! (A) |
+| 214B | No Touching! (B) |
+| 214AB | No Touching! (AB) |
+| 236C | Platinum Disc (C) |
+| 236D | Platinum Disc (D) |
+| 236CD | Platinum Disc (CD) |
+| 214C | Tetrakarn |
+| 214D | Makarakarn |
+| 214CD | Tetrakarn/Makarakarn |
+| 22A | Arrow Rain (A) |
+| 22B | Arrow Rain (B) |
+| 22AB | Arrow Rain (AB) |
+| 236236A | Hysterical Slap (A) |
+| 236236B | Hysterical Slap (B) |
+| 236236AB | Hysterical Slap (AB) |
+| 236236C | Risette Field (C) |
+| 236236D | Risette Field (D) |
+| 236236CD | Risette Field (CD) |
+| j.236236C | Aerial Risette Field (C) |
+| j.236236D | Aerial Risette Field (D) |
+| j.236236CD | Aerial Risette Field (CD) |
+| C(Explosion) | Risette Field Explosion |
+| D(Explosion) | Risette Field Explosion |
+| 214214C | Risette: Live on Stage (C) |
+| 214214D | Risette: Live on Stage (D) |
+| 214214CD | Risette: Live on Stage (CD) |
 
 ## Ken Amada
 Normal/Shadow Auto Combo's are the same.
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | Auto Combo 2nd |
+| 5AAA | Auto Combo 3rd + Koromaru C |
+| 5AAAA | Stylish Charge Thrust (A) |
+| 5AAAAA | Stylish Gigantic Impact (A) |
+| 5AAAAAA | Stylish Fire Breath (C) |
+| 236A | Charge Thrust (A) |
+| 236B | Charge Thrust (B) |
+| 236AB | Charge Thrust (AB) |
+| 236A~A | Charge Thrust (A) ~ Gigantic Impact (A) |
+| 236B~A | Charge Thrust (B) ~ Gigantic Impact (A) |
+| 236AB~A | Charge Thrust (AB) ~ Gigantic Impact (A) |
+| 236A~B | Charge Thrust (A) ~ Gigantic Impact (B) |
+| 236B~B | Charge Thrust (B) ~ Gigantic Impact (B) |
+| 236AB~B | Charge Thrust (AB) ~ Gigantic Impact (B) |
+| 236A~AB | Charge Thrust (A) ~ Gigantic Impact (AB) |
+| 236B~AB | Charge Thrust (B) ~ Gigantic Impact (AB) |
+| 236AB~AB | Charge Thrust (AB) ~ Gigantic Impact (AB) |
+| 214A | Mediarama (A) |
+| 214B | Mediarama (B) |
+| 214AB | Mediarama (AB) |
+| 236C | Zan - Hakurou Battouga (C) |
+| 236D | Zan - Hakurou Battouga (D) |
+| 236CD | Zan - Hakurou Battouga (CD) |
+| j.236C | Aerial Zan - Hakurou Battouga (C) |
+| j.236D | Aerial Zan - Hakurou Battouga (D) |
+| j.236CD | Aerial Zan - Hakurou Battouga (CD) |
+| 214C | Zetsu - Hakurou Battouga (C) |
+| 214D | Zetsu - Hakurou Battouga (D) |
+| 214CD | Zetsu - Hakurou Battouga (CD) |
+| j.214C | Aerial Zetsu - Hakurou Battouga (C) |
+| j.214D | Aerial Zetsu - Hakurou Battouga (D) |
+| j.214CD | Aerial Zetsu - Hakurou Battouga (CD) |
+| 236236A | Thunder Reign (A) |
+| 236236B | Thunder Reign (B) |
+| 236236AB | Thunder Reign (AB) |
+| 236236C | Fire Breath (C) |
+| 236236D | Fire Breath (D) |
+| 236236CD | Fire Breath (CD) |
+| j.236236C | Aerial Fire Breath (C) |
+| j.236236D | Aerial Fire Breath (D) |
+| j.236236CD | Aerial Fire Breath (CD) |
+| 214214A | Super Gattai! Ultimate Cross (A) |
+| 214214B | Super Gattai! Ultimate Cross (B) |
+| 214214AB | Super Gattai! Ultimate Cross (AB) |
 
 ## Tohru Adachi
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | Auto Combo 2nd |
+| 5AAA | Auto Combo 3rd |
+| 5AAAA | Stylish Pain in the Ass!! (A) |
+| 5AAAAA | Stylish Atom Smasher (C) |
+| 236A | Calm Down! (A) |
+| 236B | Calm Down! (B) |
+| 236AB | Calm Down! (AB) |
+| 236A~A | Calm Down! (A) ~ Pain in the Ass!! (A) |
+| 236B~A | Calm Down! (B) ~ Pain in the Ass!! (A) |
+| 236AB~A | Calm Down! (AB) ~ Pain in the Ass!! (A) |
+| 236A~B | Calm Down! (A) ~ Pain in the Ass!! (B) |
+| 236B~B | Calm Down! (B) ~ Pain in the Ass!! (B) |
+| 236AB~B | Calm Down! (AB) ~ Pain in the Ass!! (B) |
+| 214A | Scared? (A) |
+| 214B | Scared? (B) |
+| 214AB | Scared? (AB) |
+| 214C | Megidola (C) |
+| 214D | Megidola (D) |
+| 214CD | Megidola (CD) |
+| 236C | Evil Smile (C) |
+| 236D | Evil Smile (D) |
+| 236CD | Evil Smile (CD) |
+| 236236C | Atom Smasher (C) |
+| 236236D | Atom Smasher (D) |
+| 236236CD | Atom Smasher (CD) |
+| j.236236C | Aerial Atom Smasher (C) |
+| j.236236D | Aerial Atom Smasher (D) |
+| j.236236CD | Aerial Atom Smasher (CD) |
+| 236236A | Heat Riser (A) |
+| 236236B | Heat Riser (B) |
+| 236236AB | Heat Riser (AB) |
+| 214214C | Ghastly Wail (C) |
+| 214214D | Ghastly Wail (D) |
+| 214214CD | Ghastly Wail (CD) |
+| 214214A | Magatsu Mandala (A) |
+| 214214B | Magatsu Mandala (B) |
+| 214214AB | Magatsu Mandala (AB) |
 
 ## Marie
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | Auto Combo 2nd |
+| 5AAA | Auto Combo 3rd |
+| 5AAAA | Stylish Run Amok (A) |
+| 5AAAAA | Stylish Shell of Denial (B) |
+| 5BB | Neutral BB |
+| j.DP | Aerial Hot Lightning |
+| j.BD | Aerial Hot Lightning |
+| 236A | Run Amok (A) |
+| 236B | Run Amok (B) |
+| 236AB | Run Amok (AB) |
+| j.236A | Aerial Run Amok (A) |
+| j.236B | Aerial Run Amok (B) |
+| j.236AB | Aerial Run Amok (AB) |
+| 214A~A | Dance, Fallen Angels (A) ~ Additional A |
+| 214A~B | Dance, Fallen Angels (A) ~ Additional B |
+| 214B~A | Memories of Grief (B) ~ Additional A |
+| 214B~B | Memories of Grief (B) ~ Additional B |
+| 214B(Okizeme) | Memories of Grief (B) |
+| 214A | It's All Yours (A) |
+| 214B | It's All Yours (B) |
+| 214AB | It's All Yours (AB) |
+| 214A~C | It's All Yours (A) ~ Her Name is "Hope(Pandora)" |
+| 214B~C | It's All Yours (B) ~ Her Name is "Hope(Pandora)" |
+| 214AB~C | It's All Yours (AB) ~ Her Name is "Hope(Pandora)" |
+| 236C | Stigma of Condemnation (C) |
+| 236D | Stigma of Condemnation (D) |
+| 236CD | Stigma of Condemnation (CD) |
+| 214C | Abysmal Evil Eye (C) |
+| 214D | Abysmal Evil Eye (D) |
+| 214CD | Abysmal Evil Eye (CD) |
+| 236236A | Shell of Denial (A) |
+| 236236B | Shell of Denial (B) |
+| 236236AB | Shell of Denial (AB) |
+| 236236C~[A] | ShutupIhateyouyoustupidjerk (C) ~ Held A |
+| 236236D~[A] | ShutupIhateyouyoustupidjerk (D) ~ Held A |
+| 236236CD~[A] | ShutupIhateyouyoustupidjerk (CD) ~ Held A |
+| 236236C~[B] | ShutupIhateyouyoustupidjerk (C) ~ Held B |
+| 236236D~[B] | ShutupIhateyouyoustupidjerk (D) ~ Held B |
+| 236236CD~[B] | ShutupIhateyouyoustupidjerk (CD) ~ Held B |
+| 236236C~[C] | ShutupIhateyouyoustupidjerk (C) ~ Held C |
+| 236236D~[C] | ShutupIhateyouyoustupidjerk (D) ~ Held C |
+| 236236CD~[C] | ShutupIhateyouyoustupidjerk (CD) ~ Held C |
+| 236236C~[D] | ShutupIhateyouyoustupidjerk (C) ~ Held D |
+| 236236D~[D] | ShutupIhateyouyoustupidjerk (D) ~ Held D |
+| 236236CD~[D] | ShutupIhateyouyoustupidjerk (CD) ~ Held D |
+| 214214C | Shining Arrows (C) |
+| 214214D | Shining Arrows (D) |
+| 214214CD | Shining Arrows (CD) |
+| j.214214C | Aerial Shining Arrows (C) |
+| j.214214D | Aerial Shining Arrows (D) |
+| j.214214CD | Aerial Shining Arrows (CD) |
+| C(Shot) | Shining Arrows Shot (C) |
+| D(Shot) | Shining Arrows Shot (D) |
 
 ## Margaret
 
