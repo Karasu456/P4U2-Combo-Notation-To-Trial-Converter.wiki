@@ -1068,6 +1068,12 @@ Normal/Shadow Auto Combo's are the same.
 | j.236AB(Clean) | Aerial Super Spin Swing (AB) - (Clean Hit) |
 | 236C | Full Speed Slide (C) |
 | 236D | Full Speed Slide (D) |
+| 236CD | Full Speed Slide (CD) |
+| j.236C | Aerial Full Speed Slide (C) |
+| j.236D | Aerial Full Speed Slide (D) |
+| j.236CD | Aerial Full Speed Slide (CD) |
+| 214A | Super Bunt (A) |
+| 214A | Super Bunt (A) |
 
 ## Minazuki
 
