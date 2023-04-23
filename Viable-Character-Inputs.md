@@ -985,7 +985,7 @@ For Naoto's SB Snipe actions, there's a hit count command used in the trial data
 | Titanomachia(Finish) | Titanomachia Finisher |
 
 ## Yukari Takeba
-Normal/Shadow Auto Combo's are the same.
+Normal/Shadow Auto Combos are the same.
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | Auto Combo 2nd |
@@ -1037,7 +1037,7 @@ Normal/Shadow Auto Combo's are the same.
 | 214214CD | Magarula (CD) |
 
 ## Junpei Iori
-Normal/Shadow Auto Combo's are the same.
+Normal/Shadow Auto Combos are the same.
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | Auto Combo 2nd |
@@ -1200,9 +1200,28 @@ Normal/Shadow Auto Combo's are the same.
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | Auto Combo 2nd |
+| 5AAA | Auto Combo 3rd |
+| 5AAAA | Stylish Hougetsuzan: Flash Fang (A) |
+| 5AAAAA | Stylish Blazing Moon Barrage (A) |
+| DP~DP | Izayoi ~ Ura Izayoi |
+| DP~BD | Izayoi ~ Ura Izayoi |
+| BD~BD | Izayoi ~ Ura Izayoi |
+| BD~DP | Izayoi ~ Ura Izayoi |
+| j.DP | Ura Izayoi |
+| j.BD | Ura Izayoi |
+| 236A | Hougetsuzan: Flash Fang (A) |
+| 236B | Hougetsuzan: Flash Fang (B) |
+| 236AB | Hougetsuzan: Flash Fang (AB) |
+| 214A | Hougetsuzan: Soaring Fang (A) |
+| 214B | Hougetsuzan: Soaring Fang (B) |
+| 214AB | Hougetsuzan: Soaring Fang (AB) |
+| j.236A | Hougetsuzan: Destructive Fang (A) |
+| j.236B | Hougetsuzan: Destructive Fang (B) |
+| j.236AB | Hougetsuzan: Destructive Fang (AB) |
 
 ## Rise Kujikawa
-Normal/Shadow Auto Combo's are the same.
+Normal/Shadow Auto Combos are the same.
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | Auto Combo 2nd |
@@ -1240,7 +1259,7 @@ Normal/Shadow Auto Combo's are the same.
 | 214214CD | Risette: Live on Stage (CD) |
 
 ## Ken Amada
-Normal/Shadow Auto Combo's are the same.
+Normal/Shadow Auto Combos are the same.
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | Auto Combo 2nd |
@@ -1392,3 +1411,61 @@ Normal/Shadow Auto Combo's are the same.
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | Auto Combo 2nd |
+| 5AAA | Auto Combo 3rd |
+| 5AAAA | Auto Combo 4th |
+| 5AAAAA | Auto Combo 5th |
+| 5AAAAAA | Stylish Divine Vacuum (C) |
+| 5AAAAAAA | Stylish Power Slash (A) |
+| j.DP | Aerial Ultra Suplex |
+| j.BD | Aerial Ultra Suplex |
+| j.22C | Aerial 22C |
+| j.22D | Aerial 22D |
+| 236C | Divine Vacuum (C) |
+| 236D | Divine Vacuum (D) |
+| 236CD | Divine Vacuum (CD) |
+| j.236C | Aerial Divine Vacuum (C) |
+| j.236D | Aerial Divine Vacuum (D) |
+| j.236CD | Aerial Divine Vacuum (CD) |
+| 214A | Gale Slash (A) |
+| 214B | Gale Slash (B) |
+| 214AB | Gale Slash (AB) |
+| j.214A | Aerial Gale Slash (A) |
+| j.214B | Aerial Gale Slash (B) |
+| j.214AB | Aerial Gale Slash (AB) |
+| 214C | God's Hand (C) |
+| 214D | God's Hand (D) |
+| 214CD | God's Hand (CD) |
+| 236236A | Power Slash (A) |
+| 236236B | Power Slash (B) |
+| 236236AB | Power Slash (AB) |
+| 236236A~236236A | Power Slash (A) ~ Power Slash (A) |
+| 236236B~236236A | Power Slash (B) ~ Power Slash (A) |
+| 236236AB~236236A | Power Slash (AB) ~ Power Slash (A) |
+| 236236A~236236B | Power Slash (A) ~ Power Slash (B) |
+| 236236B~236236B | Power Slash (B) ~ Power Slash (B) |
+| 236236AB~236236B | Power Slash (AB) ~ Power Slash (B) |
+| 236236A~236236AB | Power Slash (A) ~ Power Slash (AB) |
+| 236236B~236236AB | Power Slash (B) ~ Power Slash (AB) |
+| 236236AB~236236AB | Power Slash (AB) ~ Power Slash (AB) |
+| 236236A~214214A | Power Slash (A) ~ Hassou Tobi (A) |
+| 236236B~214214A | Power Slash (B) ~ Hassou Tobi (A) |
+| 236236AB~214214A | Power Slash (AB) ~ Hassou Tobi (A) |
+| 236236A~214214B | Power Slash (A) ~ Hassou Tobi (B) |
+| 236236B~214214B | Power Slash (B) ~ Hassou Tobi (B) |
+| 236236AB~214214B | Power Slash (AB) ~ Hassou Tobi (B) |
+| 236236A~214214AB | Power Slash (A) ~ Hassou Tobi (AB) |
+| 236236B~214214AB | Power Slash (B) ~ Hassou Tobi (AB) |
+| 236236AB~214214AB | Power Slash (AB) ~ Hassou Tobi (AB) |
+| 236236C | Phanta Rhei (C) |
+| 236236D | Phanta Rhei (D) |
+| 236236CD | Phanta Rhei (CD) |
+| j.236236C | Aerial Phanta Rhei (C) |
+| j.236236D | Aerial Phanta Rhei (D) |
+| j.236236CD | Aerial Phanta Rhei (CD) |
+| 214214C | Mediarahan (C) |
+| 214214D | Mediarahan (D) |
+| 214214CD | Mediarahan (CD) |
+| 214214A | Hassou Tobi (A) |
+| 214214B | Hassou Tobi (B) |
+| 214214AB | Hassou Tobi (AB) |
