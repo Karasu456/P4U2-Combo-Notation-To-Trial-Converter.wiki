@@ -565,24 +565,24 @@ For Naoto's SB Snipe actions, there's a hit count command used in the trial data
 | 236A~(Cx5)~6D | Double Fangs (A) ~ Snipe(Anti-Air) ~ Snipe(Special) |
 | 236B~(Cx5)~6D | Double Fangs (B) ~ Snipe(Anti-Air) ~ Snipe(Special) |
 | 236AB~(Cx5)~6D | Double Fangs (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
-| 236A~(AB)~(Ax4) | Double Fangs (A) ~ Snipe (AB) ~ Snipe(Front) |
-| 236B~(AB)~(Ax4) | Double Fangs (B) ~ Snipe (AB) ~ Snipe(Front) |
-| 236AB~(AB)~(Ax4) | Double Fangs (AB) ~ Snipe (AB) ~ Snipe(Front) |
-| 236A~(AB)~(Ax4)~6D | Double Fangs (A) ~ Snipe (AB) ~ Snipe(Front) ~ Snipe(Special) |
-| 236B~(AB)~(Ax4)~6D | Double Fangs (B) ~ Snipe (AB) ~ Snipe(Front) ~ Snipe(Special) |
-| 236AB~(AB)~(Ax4)~6D | Double Fangs (AB) ~ Snipe (AB) ~ Snipe(Front) ~ Snipe(Special) |
-| 236A~(AB)~(Bx4) | Double Fangs (A) ~ Snipe (AB) ~ Snipe(Ricochet) |
-| 236B~(AB)~(Bx4) | Double Fangs (B) ~ Snipe (AB) ~ Snipe(Ricochet) |
-| 236AB~(AB)~(Bx4) | Double Fangs (AB) ~ Snipe (AB) ~ Snipe(Ricochet) |
-| 236A~(AB)~(Bx4)~6D | Double Fangs (A) ~ Snipe (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
-| 236B~(AB)~(Bx4)~6D | Double Fangs (B) ~ Snipe (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
-| 236AB~(AB)~(Bx4)~6D | Double Fangs (AB) ~ Snipe (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
-| 236A~(AB)~(Cx4) | Double Fangs (A) ~ Snipe (AB) ~ Snipe(Anti-Air) |
-| 236B~(AB)~(Cx4) | Double Fangs (B) ~ Snipe (AB) ~ Snipe(Anti-Air) |
-| 236AB~(AB)~(Cx4) | Double Fangs (AB) ~ Snipe (AB) ~ Snipe(Anti-Air) |
-| 236A~(AB)~(Cx4)~6D | Double Fangs (A) ~ Snipe (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
-| 236B~(AB)~(Cx4)~6D | Double Fangs (B) ~ Snipe (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
-| 236AB~(AB)~(Cx4)~6D | Double Fangs (AB) ~ Snipe (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 236A~(AB)~(Ax4) | Double Fangs (A) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Front) |
+| 236B~(AB)~(Ax4) | Double Fangs (B) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Front) |
+| 236AB~(AB)~(Ax4) | Double Fangs (AB) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Front) |
+| 236A~(AB)~(Ax4)~6D | Double Fangs (A) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Front) ~ Snipe(Special) |
+| 236B~(AB)~(Ax4)~6D | Double Fangs (B) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Front) ~ Snipe(Special) |
+| 236AB~(AB)~(Ax4)~6D | Double Fangs (AB) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Front) ~ Snipe(Special) |
+| 236A~(AB)~(Bx4) | Double Fangs (A) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Ricochet) |
+| 236B~(AB)~(Bx4) | Double Fangs (B) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Ricochet) |
+| 236AB~(AB)~(Bx4) | Double Fangs (AB) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Ricochet) |
+| 236A~(AB)~(Bx4)~6D | Double Fangs (A) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 236B~(AB)~(Bx4)~6D | Double Fangs (B) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 236AB~(AB)~(Bx4)~6D | Double Fangs (AB) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 236A~(AB)~(Cx4) | Double Fangs (A) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Anti-Air) |
+| 236B~(AB)~(Cx4) | Double Fangs (B) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Anti-Air) |
+| 236AB~(AB)~(Cx4) | Double Fangs (AB) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Anti-Air) |
+| 236A~(AB)~(Cx4)~6D | Double Fangs (A) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 236B~(AB)~(Cx4)~6D | Double Fangs (B) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 236AB~(AB)~(Cx4)~6D | Double Fangs (AB) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Anti-Air) ~ Snipe(Special) |
 | 214A | Aim (A) |
 | 214B | Aim (B) |
 | 214AB | Aim (AB) |
@@ -613,24 +613,24 @@ For Naoto's SB Snipe actions, there's a hit count command used in the trial data
 | 214A~(Cx5)~6D | Aim (A) ~ Snipe(Anti-Air) ~ Snipe(Special) |
 | 214B~(Cx5)~6D | Aim (B) ~ Snipe(Anti-Air) ~ Snipe(Special) |
 | 214AB~(Cx5)~6D | Aim (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
-| 214A~(AB)~(Ax4) | Aim (A) ~ Snipe (AB) ~ Snipe(Front) |
-| 214B~(AB)~(Ax4) | Aim (B) ~ Snipe (AB) ~ Snipe(Front) |
-| 214AB~(AB)~(Ax4) | Aim (AB) ~ Snipe (AB) ~ Snipe(Front) |
-| 214A~(AB)~(Ax4)~6D | Aim (A) ~ Snipe (AB) ~ Snipe(Front) ~ Snipe(Special) |
-| 214B~(AB)~(Ax4)~6D | Aim (B) ~ Snipe (AB) ~ Snipe(Front) ~ Snipe(Special) |
-| 214AB~(AB)~(Ax4)~6D | Aim (AB) ~ Snipe (AB) ~ Snipe(Front) ~ Snipe(Special) |
-| 214A~(AB)~(Bx4) | Aim (A) ~ Snipe (AB) ~ Snipe(Ricochet) |
-| 214B~(AB)~(Bx4) | Aim (B) ~ Snipe (AB) ~ Snipe(Ricochet) |
-| 214AB~(AB)~(Bx4) | Aim (AB) ~ Snipe (AB) ~ Snipe(Ricochet) |
-| 214A~(AB)~(Bx4)~6D | Aim (A) ~ Snipe (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
-| 214B~(AB)~(Bx4)~6D | Aim (B) ~ Snipe (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
-| 214AB~(AB)~(Bx4)~6D | Aim (AB) ~ Snipe (AB) ~ Snipe(Ricochet) ~ Snipe(Special) |
-| 214A~(AB)~(Cx4) | Aim (A) ~ Snipe (AB) ~ Snipe(Anti-Air) |
-| 214B~(AB)~(Cx4) | Aim (B) ~ Snipe (AB) ~ Snipe(Anti-Air) |
-| 214AB~(AB)~(Cx4) | Aim (AB) ~ Snipe (AB) ~ Snipe(Anti-Air) |
-| 214A~(AB)~(Cx4)~6D | Aim (A) ~ Snipe (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
-| 214B~(AB)~(Cx4)~6D | Aim (B) ~ Snipe (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
-| 214AB~(AB)~(Cx4)~6D | Aim (AB) ~ Snipe (AB) ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 214A~(AB)~(Ax4) | Aim (A) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Front) |
+| 214B~(AB)~(Ax4) | Aim (B) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Front) |
+| 214AB~(AB)~(Ax4) | Aim (AB) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Front) |
+| 214A~(AB)~(Ax4)~6D | Aim (A) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Front) ~ Snipe(Special) |
+| 214B~(AB)~(Ax4)~6D | Aim (B) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Front) ~ Snipe(Special) |
+| 214AB~(AB)~(Ax4)~6D | Aim (AB) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Front) ~ Snipe(Special) |
+| 214A~(AB)~(Bx4) | Aim (A) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Ricochet) |
+| 214B~(AB)~(Bx4) | Aim (B) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Ricochet) |
+| 214AB~(AB)~(Bx4) | Aim (AB) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Ricochet) |
+| 214A~(AB)~(Bx4)~6D | Aim (A) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 214B~(AB)~(Bx4)~6D | Aim (B) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 214AB~(AB)~(Bx4)~6D | Aim (AB) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Ricochet) ~ Snipe(Special) |
+| 214A~(AB)~(Cx4) | Aim (A) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Anti-Air) |
+| 214B~(AB)~(Cx4) | Aim (B) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Anti-Air) |
+| 214AB~(AB)~(Cx4) | Aim (AB) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Anti-Air) |
+| 214A~(AB)~(Cx4)~6D | Aim (A) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 214B~(AB)~(Cx4)~6D | Aim (B) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Anti-Air) ~ Snipe(Special) |
+| 214AB~(AB)~(Cx4)~6D | Aim (AB) ~ Snipe (AB) - **Hit Count Requirement** ~ Snipe(Anti-Air) ~ Snipe(Special) |
 | 214C | Hair-Trigger Megido (C) |
 | 214D | Hair-Trigger Megido (D) |
 | 214CD | Hair-Trigger Megido (CD) |
