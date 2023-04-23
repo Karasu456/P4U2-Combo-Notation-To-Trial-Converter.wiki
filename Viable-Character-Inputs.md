@@ -1073,12 +1073,128 @@ Normal/Shadow Auto Combo's are the same.
 | j.236D | Aerial Full Speed Slide (D) |
 | j.236CD | Aerial Full Speed Slide (CD) |
 | 214A | Super Bunt (A) |
-| 214A | Super Bunt (A) |
+| 214B | Super Bunt (B) |
+| 214[B] | Held Super Bunt (B) |
+| 214AB | Super Bunt (AB) |
+| 214A(Clean) | Super Bunt (A) - (Clean Hit) |
+| 214B(Clean) | Super Bunt (B) - (Clean Hit) |
+| 214[B](Clean) | Held Super Bunt (B) - (Clean Hit) |
+| 214AB(Clean) | Super Bunt (AB) - (Clean Hit) |
+| 214C | Deathbound (C) |
+| 214D | Deathbound (D) |
+| 214CD | Deathbound (CD) |
+| j.214C | Aerial Deathbound (C) |
+| j.214D | Aerial Deathbound (D) |
+| j.214CD | Aerial Deathbound (CD) |
+| 236236A~A | Inferno Homer (A) ~ Inferno Homer Hit (A) |
+| 236236B~A | Inferno Homer (B) ~ Inferno Homer Hit (A) |
+| 236236AB~A | Inferno Homer (AB) ~ Inferno Homer Hit (A) |
+| 236236A~B | Inferno Homer (A) ~ Inferno Homer Hit (B) |
+| 236236B~B | Inferno Homer (B) ~ Inferno Homer Hit (B) |
+| 236236AB~B | Inferno Homer (AB) ~ Inferno Homer Hit (B) |
+| 236236A~C | Inferno Homer (A) ~ Inferno Homer Hit (C) |
+| 236236B~C | Inferno Homer (B) ~ Inferno Homer Hit (C) |
+| 236236AB~C | Inferno Homer (AB) ~ Inferno Homer Hit (C) |
+| 236236A~D | Inferno Homer (A) ~ Inferno Homer Hit (D) |
+| 236236B~D | Inferno Homer (B) ~ Inferno Homer Hit (D) |
+| 236236AB~D | Inferno Homer (AB) ~ Inferno Homer Hit (D) |
+| 236236C~A | Comeback Grand Slam (C) ~ Comeback Grand Slam Hit (A) |
+| 236236D~A | Comeback Grand Slam (D) ~ Comeback Grand Slam Hit (A) |
+| 236236CD~A | Comeback Grand Slam (CD) ~ Comeback Grand Slam Hit (A) |
+| 236236C~B | Comeback Grand Slam (C) ~ Comeback Grand Slam Hit (B) |
+| 236236D~B | Comeback Grand Slam (D) ~ Comeback Grand Slam Hit (B) |
+| 236236CD~B | Comeback Grand Slam (CD) ~ Comeback Grand Slam Hit (B) |
+| 236236C~C | Comeback Grand Slam (C) ~ Comeback Grand Slam Hit (C) |
+| 236236D~C | Comeback Grand Slam (D) ~ Comeback Grand Slam Hit (C) |
+| 236236CD~C | Comeback Grand Slam (CD) ~ Comeback Grand Slam Hit (C) |
+| 236236C~D | Comeback Grand Slam (C) ~ Comeback Grand Slam Hit (D) |
+| 236236D~D | Comeback Grand Slam (D) ~ Comeback Grand Slam Hit (D) |
+| 236236CD~D | Comeback Grand Slam (CD) ~ Comeback Grand Slam Hit (D) |
+| 214214C~A | Super Vorpal Bat (C) ~ Super Vorpal Bat Hit (A) |
+| 214214D~A | Super Vorpal Bat (D) ~ Super Vorpal Bat Hit (A) |
+| 214214CD~A | Super Vorpal Bat (CD) ~ Super Vorpal Bat Hit (A) |
+| 214214C~B | Super Vorpal Bat (C) ~ Super Vorpal Bat Hit (B) |
+| 214214D~B | Super Vorpal Bat (D) ~ Super Vorpal Bat Hit (B) |
+| 214214CD~B | Super Vorpal Bat (CD) ~ Super Vorpal Bat Hit (B) |
+| 214214C~C | Super Vorpal Bat (C) ~ Super Vorpal Bat Hit (C) |
+| 214214D~C | Super Vorpal Bat (D) ~ Super Vorpal Bat Hit (C) |
+| 214214CD~C | Super Vorpal Bat (CD) ~ Super Vorpal Bat Hit (C) |
+| 214214C~D | Super Vorpal Bat (C) ~ Super Vorpal Bat Hit (D) |
+| 214214D~D | Super Vorpal Bat (D) ~ Super Vorpal Bat Hit (D) |
+| 214214CD~D | Super Vorpal Bat (CD) ~ Super Vorpal Bat Hit (D) |
+| Activate Victory Cry | Victory Cry Activates After Combo |
+| Activate V.C. | Victory Cry Activates After Combo |
 
 ## Minazuki
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | Auto Combo 2nd |
+| 5AAA | Auto Combo 3rd |
+| 5AAAA | Stylish Hougetsuzan: Flash Fang (A) |
+| 5AAAAA | Stylish Hougetsuzan: Soaring Fang (A) |
+| 5AAAAAA | Stylish Wings of Purgatory (D) |
+| j.[D] | Held Aerial D | 
+| DP~DP | Izayoi ~ Ura Izayoi |
+| DP~BD | Izayoi ~ Ura Izayoi |
+| BD~BD | Izayoi ~ Ura Izayoi |
+| BD~DP | Izayoi ~ Ura Izayoi |
+| j.DP | Ura Izayoi |
+| j.BD | Ura Izayoi |
+| 214A | Hougetsuzan: Flash Fang (A) |
+| 214B | Hougetsuzan: Flash Fang (B) |
+| 214AB | Hougetsuzan: Flash Fang (AB) |
+| 214A~(4A)~4A | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (A) ~ Destructive Fang (A) |
+| 214A~(4A)~4B | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (A) ~ Destructive Fang (B) |
+| 214A~(4A)~4AB | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (A) ~ Destructive Fang (AB) |
+| 214A~(4B)~4A | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (B) ~ Destructive Fang (A) |
+| 214A~(4B)~4B | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (B) ~ Destructive Fang (B) |
+| 214A~(4B)~4AB | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (B) ~ Destructive Fang (AB) |
+| 214A~(4AB)~4A | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (AB) ~ Destructive Fang (A) |
+| 214A~(4AB)~4B | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (AB) ~ Destructive Fang (B) |
+| 214A~(4AB)~4AB | Hougetsuzan: Flash Fang (A) ~ Soaring Fang (AB) ~ Destructive Fang (AB) |
+| 214B~(4A)~4A | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (A) ~ Destructive Fang (A) |
+| 214B~(4A)~4B | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (A) ~ Destructive Fang (B) |
+| 214B~(4A)~4AB | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (A) ~ Destructive Fang (AB) |
+| 214B~(4B)~4A | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (B) ~ Destructive Fang (A) |
+| 214B~(4B)~4B | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (B) ~ Destructive Fang (B) |
+| 214B~(4B)~4AB | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (B) ~ Destructive Fang (AB) |
+| 214B~(4AB)~4A | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (AB) ~ Destructive Fang (A) |
+| 214B~(4AB)~4B | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (AB) ~ Destructive Fang (B) |
+| 214B~(4AB)~4AB | Hougetsuzan: Flash Fang (B) ~ Soaring Fang (AB) ~ Destructive Fang (AB) |
+| 214AB~(4A)~4A | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (A) ~ Destructive Fang (A) |
+| 214AB~(4A)~4B | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (A) ~ Destructive Fang (B) |
+| 214AB~(4A)~4AB | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (A) ~ Destructive Fang (AB) |
+| 214AB~(4B)~4A | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (B) ~ Destructive Fang (A) |
+| 214AB~(4B)~4B | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (B) ~ Destructive Fang (B) |
+| 214AB~(4B)~4AB | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (B) ~ Destructive Fang (AB) |
+| 214AB~(4AB)~4A | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (AB) ~ Destructive Fang (A) |
+| 214AB~(4AB)~4B | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (AB) ~ Destructive Fang (B) |
+| 214AB~(4AB)~4AB | Hougetsuzan: Flash Fang (AB) ~ Soaring Fang (AB) ~ Destructive Fang (AB) |
+| 236A | Survival Knife (A) |
+| 236B | Survival Knife (B) |
+| 236AB | Survival Knife (AB) |
+| 236C | Aerial Tsukiyomi (C) |
+| 236D | Aerial Tsukiyomi (D) |
+| 236CD | Aerial Tsukiyomi (CD) |
+| j.236C | Aerial Tsukiyomi (C) |
+| j.236D | Aerial Tsukiyomi (D) |
+| j.236CD | Aerial Tsukiyomi (CD) |
+| 214C | Spirit Drain |
+| 214D | Life Drain |
+| 214CD | Spirit/Life Drain |
+| 236236C | Wings of Purgatory (C) |
+| 236236D | Wings of Purgatory (D) |
+| 236236CD | Wings of Purgatory (CD) |
+| j.236236C | Aerial Wings of Purgatory (C) |
+| j.236236D | Aerial Wings of Purgatory (D) |
+| j.236236CD | Aerial Wings of Purgatory (CD) |
+| 214214A | Moon Smasher (A) |
+| 214214B | Moon Smasher (B) |
+| 214214AB | Moon Smasher (AB) |
+| 214214C | Dream Fog (C) |
+| 214214D | Dream Fog (D) |
+| 214214CD | Dream Fog (CD) |
 
 ## Sho
 
