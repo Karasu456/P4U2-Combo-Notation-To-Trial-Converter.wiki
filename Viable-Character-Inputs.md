@@ -12,8 +12,8 @@ This page details all of the allowed button inputs available for each character.
 | 2B | Crouch B | 
 | 2C | Crouch C |
 | 2D | Crouch D |
-| 222CD | Instant Kill or Astral |
-| IK | Instant Kill or Astral |
+| 222CD | Instant Kill |
+| IK | Instant Kill |
 
 | Common Aerial Inputs | Corresponding Action |
 | ------------- | ------------- |
@@ -871,21 +871,203 @@ For Naoto's SB Snipe actions, there's a hit count command used in the trial data
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | P4U2 Auto Combo 2nd |
+| 5AAA | P4U2 Auto Combo 3rd |
+| 5AAAA | Stylish Guillotine Axe (A) |
+| 5AAAAA | Stylish Weaver's Art: Beast (D) |
+| 5AA | Shadow Auto Combo 2nd |
+| 5AAA | Shadow Auto Combo 3rd |
+| 5AAAA | Shadow Stylish Guillotine Axe (A) |
+| 5AAAAA | Shadow Stylish Weaver's Art: Beast (D) |
+| 236A | Chain Knuckle (A) |
+| 236B | Chain Knuckle (B) |
+| 236AB | Chain Knuckle (AB) |
+| 236A~6 | Chain Knuckle (A) ~ Winch Dash |
+| 236B~6 | Chain Knuckle (B) ~ Winch Dash |
+| 236AB~6 | Chain Knuckle (AB) ~ Winch Dash |
+| 236A~(6)~A | Chain Knuckle (A) ~ Winch Dash ~ Extra Attack (A) |
+| 236B~(6)~A | Chain Knuckle (B) ~ Winch Dash ~ Extra Attack (A) |
+| 236AB~(6)~A | Chain Knuckle (AB) ~ Winch Dash ~ Extra Attack (A) |
+| 236A~(6)~B | Chain Knuckle (A) ~ Winch Dash ~ Extra Attack (B) |
+| 236B~(6)~B | Chain Knuckle (B) ~ Winch Dash ~ Extra Attack (B) |
+| 236AB~(6)~B | Chain Knuckle (AB) ~ Winch Dash ~ Extra Attack (B) |
+| 236A~(6)~AB | Chain Knuckle (A) ~ Winch Dash ~ Extra Attack (AB) |
+| 236B~(6)~AB | Chain Knuckle (B) ~ Winch Dash ~ Extra Attack (AB) |
+| 236AB~(6)~AB | Chain Knuckle (AB) ~ Winch Dash ~ Extra Attack (AB) |
+| 214A | Guillotine Axe (A) |
+| 214B | Guillotine Axe (B) |
+| 214AB | Guillotine Axe (AB) |
+| j.214A | Guillotine Aerial (A) |
+| j.214B | Guillotine Aerial (B) |
+| j.214AB | Guillotine Aerial (AB) |
+| 22A(Set) | Set Weaver's Art: Sword (A) |
+| 22B(Set) | Set Weaver's Art: Sword (B) |
+| 22A(Hit) | Hit Weaver's Art: Sword (A) |
+| 22B(Hit) | Hit Weaver's Art: Sword (B) |
+| 236C(Set) | Set Weaver's Art: Orb (C) |
+| 236D(Set) | Set Weaver's Art: Orb (D) |
+| 236CD(Set) | Set Weaver's Art: Orb (CD) |
+| 236C (Hit) | Hit Weaver's Art: Orb (C) |
+| 236236C | Weaver's Art: Beast (C) |
+| 236236D | Weaver's Art: Beast (D) |
+| 236236CD | Weaver's Art: Beast (CD) |
+| 214214C | Weaver's Art: Breaking Wheel (C) |
+| 214214D | Weaver's Art: Breaking Wheel (D) |
+| 214214CD | Weaver's Art: Breaking Wheel (CD) |
+| 214214A | Brutal Impact (A) |
+| 214214B | Brutal Impact (B) |
+| 214214AB | Brutal Impact (AB) |
 
 ## Shadow Labrys
 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | Auto Combo 2nd |
+| 5AAA | Auto Combo 3rd |
+| 5AAAA | Stylish Axe Guillotine (A) |
+| 5AAAAA | Stylish Challenge Authority (C) |
+| 8C | Neutral 8C |
+| j.8C | Aerial 8C |
+| 236A | Chain Knuckle (A) |
+| 236B | Chain Knuckle (B) |
+| 236AB | Chain Knuckle (AB) |
+| 214A | Guillotine Axe (A) |
+| 214B | Guillotine Axe (B) |
+| 214AB | Guillotine Axe (AB) |
+| j.214A | Guillotine Aerial (A) |
+| j.214B | Guillotine Aerial (B) |
+| j.214AB | Guillotine Aerial (AB) |
+| 236C | Flame of Hades (C) |
+| 236D | Flame of Hades (D) |
+| 236CD | Flame of Hades (CD) |
+| j.236C | Aerial Flame of Hades (C) |
+| j.236D | Aerial Flame of Hades (D) |
+| j.236CD | Aerial Flame of Hades (CD) |
+| 214C | Buffalo Hammer (C) |
+| 214D | Buffalo Hammer (D) |
+| 214CD | Buffalo Hammer (CD) |
+| j.214C | Aerial Buffalo Hammer (C) |
+| j.214D | Aerial Buffalo Hammer (D) |
+| j.214CD | Aerial Buffalo Hammer (CD) |
+| [4]6C | Massive Slaughter (C) |
+| [4]6D | Massive Slaughter (D) |
+| [4]6CD | Massive Slaughter (CD) |
+| [1]6C | Massive Slaughter (C) |
+| [1]6D | Massive Slaughter (D) |
+| [1]6CD | Massive Slaughter (CD) |
+| j.[4]6C | Aerial Massive Slaughter (C) |
+| j.[4]6D | Aerial Massive Slaughter (D) |
+| j.[4]6CD | Aerial Massive Slaughter (CD) |
+| [2]8C | Public Execution (C) |
+| [2]8D | Public Execution (D) |
+| [2]8CD | Public Execution (CD) |
+| [1]8C | Public Execution (C) |
+| [1]8D | Public Execution (D) |
+| [1]8CD | Public Execution (CD) |
+| j.[2]8C | Aerial Public Execution (C) |
+| j.[2]8D | Aerial Public Execution (D) |
+| j.[2]8CD | Aerial Public Execution (CD) |
+| 236236C | Challenge Authority (C) |
+| 236236D | Challenge Authority (D) |
+| 236236CD | Challenge Authority (CD) |
+| j.236236C | Aerial Challenge Authority (C) |
+| j.236236D | Aerial Challenge Authority (D) |
+| j.236236CD | Aerial Challenge Authority (CD) |
+| 214214A | Brutal Impact (A) |
+| 214214B | Brutal Impact (B) |
+| 214214AB | Brutal Impact (AB) |
+| 214214C | Titanomachia (C) |
+| 214214D | Titanomachia (D) |
+| 214214CD | Titanomachia (CD) |
+| j.214214C | Aerial Titanomachia (C) |
+| j.214214D | Aerial Titanomachia (D) |
+| j.214214CD | Aerial Titanomachia (CD) |
+| Titanomachia(Finish) | Titanomachia Finisher |
 
 ## Yukari Takeba
-
+Normal/Shadow Auto Combo's are the same.
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | Auto Combo 2nd |
+| 5AAA | Auto Combo 3rd |
+| 5AAAA | Stylish Feather Flip (C) |
+| 5AAAAA | Stylish Feather Shot (A) |
+| 5AAAAAA | Stylish Aerial Hyper Feather Shot (A) |
+| 5[B] | Held Neutral B |
+| 2[B] | Held Crouching B |
+| j.[B] | Held Aerial B |
+| j.2[B] | Held Aerial 2B |
+| 5D(Miss) | Neutral D (Miss) |
+| 236A | Feather Arrow (A) |
+| 236B | Feather Arrow (B) |
+| 236AB | Feather Arrow (AB) |
+| j.236A | Aerial Feather Arrow (A) |
+| j.236B | Aerial Feather Arrow (B) |
+| j.236AB | Aerial Feather Arrow (AB) |
+| 214A | Feather Bomb (A) |
+| 214B | Feather Bomb (B) |
+| 214AB | Feather Bomb (AB) |
+| Bomb(Explosion) | Feather Bomb (Explosion) |
+| 214C | Magaru (C) |
+| 214D | Magaru (D) |
+| 214CD | Magaru (CD) |
+| j.214C | Aerial Magaru (C) |
+| j.214D | Aerial Magaru (D) |
+| j.214CD | Aerial Magaru (CD) |
+| 236C~A | Feather Flip (C) ~ Feather Shot (A) |
+| 236D~A | Feather Flip (D) ~ Feather Shot (A) |
+| 236CD~A | Feather Flip (CD) ~ Feather Shot (A) |
+| 236C~B | Feather Flip (C) ~ Feather Shot (B) |
+| 236D~B | Feather Flip (D) ~ Feather Shot (B) |
+| 236CD~B | Feather Flip (CD) ~ Feather Shot (B) |
+| 236C~C | Feather Flip (C) ~ Feather Shot (C) |
+| 236D~C | Feather Flip (D) ~ Feather Shot (C) |
+| 236CD~C | Feather Flip (CD) ~ Feather Shot (C) |
+| 236C~D | Feather Flip (C) ~ Feather Shot (D) |
+| 236D~D | Feather Flip (D) ~ Feather Shot (D) |
+| 236CD~D | Feather Flip (CD) ~ Feather Shot (D) |
+| 236236A | Hyper Feather Shot (A) |
+| 236236B | Hyper Feather Shot (B) |
+| 236236AB | Hyper Feather Shot (AB) |
+| j.236236A | Aerial Hyper Feather Shot (A) |
+| j.236236B | Aerial Hyper Feather Shot (B) |
+| j.236236AB | Aerial Hyper Feather Shot (AB) |
+| 214214C | Magarula (C) |
+| 214214D | Magarula (D) |
+| 214214CD | Magarula (CD) |
 
 ## Junpei Iori
-
+Normal/Shadow Auto Combo's are the same.
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
+| 5AA | Auto Combo 2nd |
+| 5AAA | Auto Combo 3rd |
+| 5AAAA | Stylish Super Spin Swing (A) |
+| 5AAAAA | Stylish Inferno Homer (A) |
+| 5AAAAAA | Stylish Inferno Homer Hit (A) |
+| 5B(Clean) | Neutral B (Clean Hit) |
+| 2B(Clean) | Crouching B (Clean Hit) |
+| j.B(Clean) | Aerial B (Clean Hit) |
+| DP | Super Flamingo Swing (Stance) |
+| BD | Super Flamingo Swing (Stance) |
+| DP(Hit) | Super Flamingo Swing (Hit) |
+| BD(Hit) | Super Flamingo Swing (Hit) |
+| DP(Clean) | Super Flamingo Swing (Clean Hit) |
+| BD(Clean) | Super Flamingo Swing (Clean Hit) |
+| 236A | Super Spin Swing (A) |
+| 236B | Super Spin Swing (B) |
+| 236AB | Super Spin Swing (AB) |
+| 236A(Clean) | Super Spin Swing (A) - (Clean Hit) |
+| 236B(Clean) | Super Spin Swing (B) - (Clean Hit) |
+| 236AB(Clean) | Super Spin Swing (AB) - (Clean Hit) |
+| j.236A | Aerial Super Spin Swing (A) |
+| j.236B | Aerial Super Spin Swing (B) |
+| j.236AB | Aerial Super Spin Swing (AB) |
+| j.236A(Clean) | Aerial Super Spin Swing (A) - (Clean Hit) |
+| j.236B(Clean) | Aerial Super Spin Swing (B) - (Clean Hit) |
+| j.236AB(Clean) | Aerial Super Spin Swing (AB) - (Clean Hit) |
+| 236C | Full Speed Slide (C) |
+| 236D | Full Speed Slide (D) |
 
 ## Minazuki
 
@@ -898,12 +1080,12 @@ For Naoto's SB Snipe actions, there's a hit count command used in the trial data
 | ------------- | ------------- |
 
 ## Rise Kujikawa
-
+Normal/Shadow Auto Combo's are the same.
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
 ## Ken Amada
-
+Normal/Shadow Auto Combo's are the same.
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 
