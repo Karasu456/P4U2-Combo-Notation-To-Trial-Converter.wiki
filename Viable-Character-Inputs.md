@@ -285,10 +285,8 @@ This page details all of the allowed button inputs available for each character.
 | 236236B | Power Charge (B) |
 | 214214C | Agneyastra (C) |
 | 214214D | Agneyastra (D) |
-| 214214CD | Agneyastra (CD) |
 | j.214214C | Aerial Agneyastra (C) |
 | j.214214D | Aerial Agneyastra (D) |
-| j.214214CD | Aerial Agneyastra (CD) |
 
 ## Yukiko Amagi
 
