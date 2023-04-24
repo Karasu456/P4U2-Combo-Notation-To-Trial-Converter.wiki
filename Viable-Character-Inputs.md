@@ -839,8 +839,6 @@ For Naoto's SB Snipe actions, there's a hit count command used in the trial data
 | j.236A | Aerial Maziodyne (A) |
 | j.236B | Aerial Maziodyne (B) |
 | j.236AB | Aerial Maziodyne (AB) |
-| 236A(Awakened) | Awakened Maziodyne (A) |
-| j.236A(Awakened) | Aerial Awakened Maziodyne (A) |
 | 214A | Mabufudyne (A) |
 | 214B | Mabufudyne (B) |
 | 214AB | Mabufudyne (AB) |
@@ -856,7 +854,6 @@ For Naoto's SB Snipe actions, there's a hit count command used in the trial data
 | 236236AB | Mind Charge (AB) |
 | 236236C | Mahamaon |
 | 236236D | Mamudoon |
-| 236236CD | Mamudoon (CD) |
 | 214214A | Diarahan (A) |
 | 214214AB | Diarahan (AB) |
 | 214214C | Ghastly Wail (C) |
@@ -1033,7 +1030,7 @@ Normal/Shadow Auto Combos are the same.
 | 214214CD | Magarula (CD) |
 
 ## Junpei Iori
-Normal/Shadow Auto Combos are the same. For Junpei's B/AB Inferno Homer Hits, there's a hit count command used in the trial data labeled '**h#**'. This enables the move to be marked as completed when the hit count is equal to the value of the #. As a result, they will need to be adjusted per combo.
+Normal/Shadow Auto Combos are the same. 
 | Character Specific Inputs | Corresponding Action |
 | ------------- | ------------- |
 | 5AA | Auto Combo 2nd |
@@ -1083,17 +1080,17 @@ Normal/Shadow Auto Combos are the same. For Junpei's B/AB Inferno Homer Hits, th
 | j.214D | Aerial Deathbound (D) |
 | j.214CD | Aerial Deathbound (CD) |
 | 236236A~A | Inferno Homer (A) ~ Inferno Homer Hit (A) |
-| 236236B~A | Inferno Homer (B) ~ Inferno Homer Hit (A) - **Hit Count Requirement** |
-| 236236AB~A | Inferno Homer (AB) ~ Inferno Homer Hit (A) - **Hit Count Requirement** |
+| 236236B~A | Inferno Homer (B) ~ Inferno Homer Hit (A) |
+| 236236AB~A | Inferno Homer (AB) ~ Inferno Homer Hit (A) |
 | 236236A~B | Inferno Homer (A) ~ Inferno Homer Hit (B) |
-| 236236B~B | Inferno Homer (B) ~ Inferno Homer Hit (B) - **Hit Count Requirement** |
-| 236236AB~B | Inferno Homer (AB) ~ Inferno Homer Hit (B) - **Hit Count Requirement** |
+| 236236B~B | Inferno Homer (B) ~ Inferno Homer Hit (B) |
+| 236236AB~B | Inferno Homer (AB) ~ Inferno Homer Hit (B) |
 | 236236A~C | Inferno Homer (A) ~ Inferno Homer Hit (C) |
-| 236236B~C | Inferno Homer (B) ~ Inferno Homer Hit (C) - **Hit Count Requirement** |
-| 236236AB~C | Inferno Homer (AB) ~ Inferno Homer Hit (C) - **Hit Count Requirement** |
+| 236236B~C | Inferno Homer (B) ~ Inferno Homer Hit (C) |
+| 236236AB~C | Inferno Homer (AB) ~ Inferno Homer Hit (C) |
 | 236236A~D | Inferno Homer (A) ~ Inferno Homer Hit (D) |
-| 236236B~D | Inferno Homer (B) ~ Inferno Homer Hit (D) - **Hit Count Requirement** |
-| 236236AB~D | Inferno Homer (AB) ~ Inferno Homer Hit (D) - **Hit Count Requirement** |
+| 236236B~D | Inferno Homer (B) ~ Inferno Homer Hit (D) |
+| 236236AB~D | Inferno Homer (AB) ~ Inferno Homer Hit (D) |
 | 236236C~A | Comeback Grand Slam (C) ~ Comeback Grand Slam Hit (A) |
 | 236236D~A | Comeback Grand Slam (D) ~ Comeback Grand Slam Hit (A) |
 | 236236CD~A | Comeback Grand Slam (CD) ~ Comeback Grand Slam Hit (A) |
