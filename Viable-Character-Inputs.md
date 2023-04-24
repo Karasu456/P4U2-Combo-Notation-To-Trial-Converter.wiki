@@ -729,7 +729,6 @@ For Naoto's SB Snipe actions, there's a hit count command used in the trial data
 | 236B | Kill Rush (B) |
 | 236AB | Kill Rush (AB) |
 | 214A | Dodge Strike (A) |
-| 214B | Dodge Strike (B) |
 | 214AB | Dodge Strike (AB) |
 | 6A | Corkscrew (A) |
 | 6B | Corkscrew (B) |
