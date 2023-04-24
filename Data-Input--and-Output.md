@@ -19,7 +19,7 @@ Our primary data input is going to be placed in the top right textbox in the app
 | Persona Broken? | Sets both the player and enemy in a state where their persona's are broken and unusable. |
 | Enemy Fear? | Sets the enemy in a fear status that forces a fatal counter when they are counter hit, makes breaking grabs impossible, and powers Ghastly Wail supers. |
 | No Miss? | A trial mode setting that doesn't drop progression in the trial when a move isn't timed correctly. Best to use for special move demonstration challenges with the setting of Use Every Move?. |
-| Use Every Move? | A trial mode setting that requires the player to use every move listed in the combo trial. If paired with No Miss?, you can create trials for showcasing every special/super move. |
+| Use Every Move? | A trial mode setting that requires the player to use every move listed in the combo trial but is still limited to the moves being within the same combo. If paired with No Miss?, you can create trials for showcasing every special/super move. |
 | Shadow | If applicable, this will update the current dictionary used to create the Combo Trial Data to be for a character's Shadow form. Also enables Infinite Frenzy? and disables Awakening?/Instant Kill Ready? to be checked. |
 | Infinite Frenzy? | Sets the player's Shadow Frenzy state to be infinite rather than the original timer. |
 
