@@ -283,7 +283,6 @@ This page details all of the allowed button inputs available for each character.
 | 236236CD | God's Hand (CD) |
 | 236236A | Power Charge (A) |
 | 236236B | Power Charge (B) |
-| 236236AB | Power Charge (AB) |
 | 214214C | Agneyastra (C) |
 | 214214D | Agneyastra (D) |
 | 214214CD | Agneyastra (CD) |
