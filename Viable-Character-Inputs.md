@@ -368,9 +368,27 @@ This page details all of the allowed button inputs available for each character.
 | 236B~j.214A | Cruel Attack (B) ~ Bet Ya Can't Take This! (A)|
 | 236B~j.214B | Cruel Attack (B) ~ Bet Ya Can't Take This! (B)|
 | 236B~j.214AB | Cruel Attack (B) ~ Bet Ya Can't Take This! (AB)|
+| 236B~(j.214A)~236A | Cruel Attack (B) ~ Bet Ya Can't Take This! (A) ~ Added Cruel Attack (A) |
+| 236B~(j.214B)~236A | Cruel Attack (B) ~ Bet Ya Can't Take This! (B) ~ Added Cruel Attack (A) |
+| 236B~(j.214AB)~236A | Cruel Attack (B) ~ Bet Ya Can't Take This! (AB) ~ Added Cruel Attack (A) |
+| 236B~(j.214A)~236B | Cruel Attack (B) ~ Bet Ya Can't Take This! (A) ~ Added Cruel Attack (B) |
+| 236B~(j.214B)~236B | Cruel Attack (B) ~ Bet Ya Can't Take This! (B) ~ Added Cruel Attack (B) |
+| 236B~(j.214AB)~236B | Cruel Attack (B) ~ Bet Ya Can't Take This! (AB) ~ Added Cruel Attack (B) |
+| 236B~(j.214A)~236AB | Cruel Attack (B) ~ Bet Ya Can't Take This! (A) ~ Added Cruel Attack (AB) |
+| 236B~(j.214B)~236AB | Cruel Attack (B) ~ Bet Ya Can't Take This! (B) ~ Added Cruel Attack (AB) |
+| 236B~(j.214AB)~236AB | Cruel Attack (B) ~ Bet Ya Can't Take This! (AB) ~ Added Cruel Attack (AB) |
 | 236AB~j.214A | Cruel Attack (AB) ~ Bet Ya Can't Take This! (A)|
 | 236AB~j.214B | Cruel Attack (AB) ~ Bet Ya Can't Take This! (B)|
 | 236AB~j.214AB | Cruel Attack (AB) ~ Bet Ya Can't Take This! (AB)|
+| 236AB~(j.214A)~236A | Cruel Attack (AB) ~ Bet Ya Can't Take This! (A) ~ Added Cruel Attack (A) |
+| 236AB~(j.214B)~236A | Cruel Attack (AB) ~ Bet Ya Can't Take This! (B) ~ Added Cruel Attack (A) |
+| 236AB~(j.214AB)~236A | Cruel Attack (AB) ~ Bet Ya Can't Take This! (AB) ~ Added Cruel Attack (A) |
+| 236AB~(j.214A)~236B | Cruel Attack (AB) ~ Bet Ya Can't Take This! (A) ~ Added Cruel Attack (B) |
+| 236AB~(j.214B)~236B | Cruel Attack (AB) ~ Bet Ya Can't Take This! (B) ~ Added Cruel Attack (B) |
+| 236AB~(j.214AB)~236B | Cruel Attack (AB) ~ Bet Ya Can't Take This! (AB) ~ Added Cruel Attack (B) |
+| 236AB~(j.214A)~236AB | Cruel Attack (AB) ~ Bet Ya Can't Take This! (A) ~ Added Cruel Attack (AB) |
+| 236AB~(j.214B)~236AB | Cruel Attack (AB) ~ Bet Ya Can't Take This! (B) ~ Added Cruel Attack (AB) |
+| 236AB~(j.214AB)~236AB | Cruel Attack (AB) ~ Bet Ya Can't Take This! (AB) ~ Added Cruel Attack (AB) |
 | CD~236A | Throw ~ Added Cruel Attack (A) |
 | CD~236B | Throw ~ Added Cruel Attack (B) |
 | CD~236AB | Throw ~ Added Cruel Attack (AB) |
