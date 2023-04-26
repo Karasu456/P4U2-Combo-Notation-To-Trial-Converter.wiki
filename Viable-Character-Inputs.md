@@ -723,6 +723,14 @@ For Naoto's SB Snipe actions, there's a hit count command used in the trial data
 | 236236A(Full Charge) | Full Charge Myriad Arrows (A) |
 | 236236B(Full Charge) | Full Charge Myriad Arrows (B) |
 | 236236AB(Full Charge) | Full Charge Myriad Arrows (AB) |
+| 236236C | Bufudyne (C) |
+| 236236D | Bufudyne (D) |
+| 236236CD | Bufudyne (CD) |
+| 214214C | Mabufudyne (C) |
+| 214214D | Mabufudyne (D) |
+| 214214CD | Mabufudyne (CD) |
+| C(Shot) | Mabufudyne Ice Shot (C) |
+| D(Shot) | Mabufudyne Ice Shot (D) |
 
 ## Akihiko Sanada
 
