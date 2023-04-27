@@ -206,7 +206,6 @@ This page details all of the allowed button inputs available for each character.
 | j.4CD | VSlash - Flying Flash Cut (CD) |
 | j.2C | Mirage Slash (C) |
 | j.2D | Mirage Slash (D) |
-| j.2CD | Mirage Slash (CD) |
 | 236236C | Garudyne (C) |
 | 236236D | Garudyne (D) |
 | 236236CD | Garudyne (CD) |
