@@ -12,8 +12,8 @@ Our primary data input is going to be placed in the top right textbox in the app
 | SP Full? | Setting to set the percent of SP to the maximum amount, regardless of Awakening?'s check state. If an input in SP(%) exceeds, 99 or 149(Awakening? checked), this will be checked and added. |
 | Awakening? | Sets the player in their Awakening state. If checked, the user will not be able to select Shadow and vice versa. |
 | Instant Kill Ready? | Sets the player in a state ready to use their Instant Kill move. Shadow characters cannot use this. |
-| HP Recovery? | After the combo is finished, the player and enemy dummy will have their HP recovered. |
-| E-HP Recovery? | After the combo is finished, only the enemy will have their HP recovered. |
+| Heal After Combo? | After the combo is finished, the player and enemy dummy will have their HP recovered. |
+| Heal Enemy Only? | After the combo is finished, only the enemy will have their HP recovered. |
 | Player Panic? | Sets the player in a panic status that reverses their Left/Right controls. |
 | Player Shock? | Sets the player in a shock status that limits their mobility to only use a hop or advancing special moves. |
 | Persona Broken? | Sets both the player and enemy in a state where their persona's are broken and unusable. |
